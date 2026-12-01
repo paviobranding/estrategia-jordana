@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jordana Kur Nazareth · Estratégia de marca</title>
+<style>
+/* VOICE: apresentação final de estratégia, calma e segura, uma ideia por bloco.
+   IDEA: um caderno de marca de produto premium, folheado em capítulos.
+   PICTURE: a Jordana em foto wide na abertura; diagramas próprios em cada bloco.
+   COLOUR and TYPE: branco, preto e cinza claro #F5F5F7; Neue Montreal com Helvetica.
+   LAYOUT: cabeçalho fixo, páginas por âncora, bandas em blocos arredondados até 1240px. */
+:root{color-scheme:light;--bg:#fff;--ink:#0b0b0c;--mute:#6e6e73;--soft:#f5f5f7;--line:#e3e3e6;--r:22px;
+--f:"Neue Montreal","PP Neue Montreal","Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;font-weight:500;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,88px);line-height:1.02;letter-spacing:-.035em}
+h2{font-size:clamp(30px,4.4vw,52px);line-height:1.05}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+.mute{color:var(--mute)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(44px,7vw,104px) 0}
+.band.soft{background:var(--soft)}
+.lead{font-size:clamp(19px,2vw,24px);line-height:1.4;max-width:62ch;margin-top:18px}
+.kicker{font-size:15px;color:var(--mute);margin-bottom:12px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.6) blur(18px);-webkit-backdrop-filter:saturate(1.6) blur(18px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:18px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none}
+.brand img{height:40px;width:auto}
+.brand span{font-size:14px;color:var(--mute)}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;padding:8px 13px;border-radius:99px;min-height:36px;display:flex;align-items:center}
+nav a[aria-current=page]{background:var(--ink);color:#fff}
+nav a:hover:not([aria-current]){background:var(--soft)}
+@media(max-width:700px){.brand span{display:none}.hd{gap:10px}}
+/* pages */
+.page{display:none}.page.on{display:block}
+.pagehead{padding-top:clamp(48px,8vw,110px);padding-bottom:clamp(28px,4vw,48px)}
+.num{font-size:15px;color:var(--mute);margin-bottom:14px}
+/* grid & cards */
+.g{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--soft);border-radius:var(--r);padding:clamp(20px,2.4vw,30px)}
+.band.soft .card:not(.ink){background:#fff}
+.card.ink{background:var(--ink);color:#fff}
+.card.ink .mute{color:#a1a1a6}
+.card p+p{margin-top:10px}
+.card h3+p{margin-top:8px}
+.secthead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(26px,4vw,48px)}
+.secthead p{color:var(--mute)}
+@media(max-width:800px){.secthead{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(30px,3.6vw,54px);line-height:1;letter-spacing:-.035em;font-weight:500;white-space:nowrap}
+.tag{display:inline-block;font-size:13px;padding:4px 10px;border-radius:99px;background:#fff;border:1px solid var(--line);margin:3px 4px 3px 0}
+.card.ink .tag{background:transparent;border-color:#3a3a3c;color:#fff}
+ul.clean{list-style:none;margin:10px 0 0;padding:0}
+ul.clean li{padding:9px 0;border-top:1px solid var(--line)}
+.card.ink ul.clean li{border-color:#2c2c2e}
+.btn{font:inherit;font-size:15px;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:99px;padding:10px 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.ghost{background:transparent;color:var(--ink)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.next{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding:32px 0 8px;margin-top:8px}
+.next a{text-decoration:none;color:var(--ink);font-size:clamp(22px,3vw,34px);letter-spacing:-.02em}
+.next a span{color:var(--mute)}
+.valid{border:1px dashed #b9b9be;border-radius:var(--r);padding:clamp(20px,2.4vw,28px);background:#fff}
+.valid h3{font-size:17px;margin-bottom:8px}
+.valid li{margin:6px 0;color:#3a3a3c}
+.valid ul{margin:0;padding-left:18px}
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+/* hero */
+.hero{padding-top:clamp(40px,7vw,96px)}
+.hero h1{max-width:13ch}
+.heroimg{margin-top:clamp(28px,4vw,52px);border-radius:28px;overflow:hidden;aspect-ratio:21/9;background:var(--soft)}
+.heroimg img{width:100%;height:100%;object-fit:cover;object-position:62% 38%;display:block}
+@media(max-width:600px){.heroimg{aspect-ratio:4/3;border-radius:20px}}
+.herorow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:18px;color:var(--mute);font-size:15px}
+.pillar{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit;transition:transform .25s ease}
+.pillar:hover{transform:translateY(-4px)}
+.pillar .pn{font-size:14px;color:var(--mute)}
+.pillar h3{font-size:26px}
+.pillar .go{margin-top:auto;font-size:15px}
+/* bars */
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;align-items:center;margin:10px 0}
+.bar .t{height:38px;background:#d2d2d7;border-radius:10px;display:flex;align-items:center;justify-content:flex-end;padding:0 12px;font-size:15px;white-space:nowrap;transition:width 1s ease}
+.bar .t.k{background:var(--ink);color:#fff}
+.bar .l{font-size:15px;color:var(--mute)}
+/* canvas */
+.canvas{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));grid-auto-rows:minmax(130px,auto);gap:10px}
+.cv{background:var(--soft);border-radius:18px;padding:16px;font-size:15px}
+.cv h4{font-size:14px;color:var(--mute);font-weight:500;margin-bottom:8px}
+.cv.key{background:var(--ink);color:#fff}.cv.key h4{color:#a1a1a6}
+.cv.key .tag{background:transparent;border-color:#3a3a3c;color:#fff}
+.c-par{grid-column:1/3;grid-row:1/3}.c-ati{grid-column:3/5;grid-row:1}.c-rec{grid-column:3/5;grid-row:2}
+.c-pro{grid-column:5/7;grid-row:1/3}.c-rel{grid-column:7/9;grid-row:1}.c-can{grid-column:7/9;grid-row:2}
+.c-seg{grid-column:9/11;grid-row:1/3}.c-cus{grid-column:1/6;grid-row:3}.c-rei{grid-column:6/11;grid-row:3}
+.band.soft .flip .fc:not(.back){background:#fff}
+@media(max-width:900px){.canvas{grid-template-columns:repeat(2,minmax(0,1fr))}.canvas>*{grid-column:auto!important;grid-row:auto!important}.c-pro{grid-column:1/3!important}}
+@media(max-width:520px){.canvas{grid-template-columns:minmax(0,1fr)}.c-pro{grid-column:auto!important}}
+/* journey */
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+@media(max-width:900px){.phases{grid-template-columns:minmax(0,1fr)}}
+.phase{background:var(--soft);border-radius:18px;padding:14px}
+.phase h4{font-size:15px;margin-bottom:10px}
+.step{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;font:inherit;font-size:15px;background:#fff;border:1px solid transparent;border-radius:12px;padding:10px;margin-top:6px;cursor:pointer;color:var(--ink);min-height:44px}
+.step b{font-weight:500;flex:none;width:24px;height:24px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:12px}
+.step[aria-pressed=true]{background:var(--ink);color:#fff}
+.step[aria-pressed=true] b{background:#fff;color:var(--ink)}
+.detail{margin-top:16px;background:var(--ink);color:#fff;border-radius:var(--r);padding:24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.detail .dn{font-size:56px;line-height:1;letter-spacing:-.04em}
+.detail p{color:#d2d2d7}
+/* flip cards */
+.flip{perspective:1200px;cursor:pointer;min-height:230px;border:0;padding:0;background:none;font:inherit;text-align:left;color:inherit}
+.flip .in2{position:relative;width:100%;height:100%;min-height:230px;transition:transform .6s;transform-style:preserve-3d}
+.flip[aria-pressed=true] .in2{transform:rotateY(180deg)}
+.flip .fc{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--soft)}
+.flip .fc.back{transform:rotateY(180deg);background:var(--ink);color:#fff;font-size:16px}
+.flip .fc .hint{margin-top:auto;font-size:13px;color:var(--mute)}
+.flip .fc.back .hint{color:#a1a1a6}
+.flip .n{font-size:40px;letter-spacing:-.04em;line-height:1}
+@media(prefers-reduced-motion:reduce){.flip .in2{transition:none}}
+/* segments */
+.layers{display:flex;flex-direction:column;align-items:center;gap:10px}
+.layer{border-radius:18px;padding:18px 22px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:center;background:var(--soft);width:100%}
+.layer:nth-child(1){background:var(--ink);color:#fff;width:76%}
+.layer:nth-child(1) .mute{color:#a1a1a6}
+.layer:nth-child(2){width:84%;background:#d2d2d7}
+.layer:nth-child(3){width:92%;background:#e8e8ed}
+.layer:nth-child(4){background:#fff}
+.layer h3{font-size:19px}
+.layer .role{font-size:15px;font-weight:500}
+@media(max-width:800px){.layer{grid-template-columns:minmax(0,1fr);width:100%!important;gap:6px}}
+/* empathy */
+.emp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;position:relative}
+.emp .card{min-height:170px}
+.emp .center{grid-column:2;grid-row:2;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+@media(max-width:800px){.emp{grid-template-columns:minmax(0,1fr)}.emp .center{grid-column:auto;grid-row:auto;order:-1}}
+.atob{display:grid;grid-template-columns:minmax(0,1fr) 80px minmax(0,1fr);align-items:stretch;gap:0}
+.atob .arrow{display:grid;place-items:center;font-size:34px}
+@media(max-width:700px){.atob{grid-template-columns:minmax(0,1fr)}.atob .arrow{transform:rotate(90deg);padding:6px}}
+/* funnel */
+.fun{display:flex;flex-direction:column;align-items:center;gap:8px}
+.fs{border-radius:14px;padding:14px 18px;display:flex;justify-content:space-between;gap:16px;align-items:center;background:#e8e8ed}
+.fs b{font-weight:500;font-size:clamp(18px,2.2vw,24px);white-space:nowrap}
+.fs span{font-size:14px;color:#3a3a3c}
+.fs.k{background:var(--ink);color:#fff}.fs.k span{color:#d2d2d7}
+/* persona */
+.persona{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px}
+@media(max-width:860px){.persona{grid-template-columns:minmax(0,1fr)}}
+.pphoto{border-radius:var(--r);overflow:hidden;background:var(--soft);position:relative;min-height:420px}
+.pphoto img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0}
+.pphoto .cap{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:16px;padding:14px 16px}
+.pphoto .cap h3{font-size:24px}
+.quote{font-size:clamp(22px,2.6vw,30px);line-height:1.25;letter-spacing:-.02em}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 4px}
+.tab{font:inherit;font-size:15px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:99px;padding:8px 16px;min-height:44px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.kv{display:grid;grid-template-columns:9em minmax(0,1fr);gap:8px 16px;font-size:16px}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+@media(max-width:520px){.kv{grid-template-columns:minmax(0,1fr)}.kv dd{margin-bottom:8px}}
+/* calculator */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:800px){.calc{grid-template-columns:minmax(0,1fr)}}
+.field{margin-bottom:22px}
+.field label{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px;gap:10px}
+.field output{font-weight:500;white-space:nowrap}
+input[type=range]{width:100%;accent-color:#0b0b0c;height:28px}
+.res .big{font-size:clamp(40px,6vw,72px)}
+/* quiz */
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+@media(max-width:600px){.opts{grid-template-columns:minmax(0,1fr)}}
+.opt{font:inherit;font-size:16px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:16px;padding:16px;cursor:pointer;min-height:56px;color:var(--ink)}
+.opt[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* value equation */
+.eq{display:grid;grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr);gap:0;align-items:stretch}
+.eq .op{display:grid;place-items:center;font-size:44px;font-weight:300}
+@media(max-width:800px){.eq{grid-template-columns:minmax(0,1fr)}.eq .op{padding:4px}}
+.eqrow{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.card.ink .eqrow{border-color:#2c2c2e}
+.eqrow b{font-weight:500}
+.meter{display:flex;gap:4px;margin-top:6px}.meter i{flex:1;height:8px;border-radius:4px;background:#d2d2d7}.meter i.on{background:var(--ink)}
+.card.ink .meter i{background:#3a3a3c}.card.ink .meter i.on{background:#fff}
+/* ladder */
+.ladder{display:flex;flex-direction:column-reverse;gap:10px}
+.rung{border-radius:18px;padding:20px 22px;display:grid;grid-template-columns:3em minmax(0,1fr);gap:16px;align-items:center;background:var(--soft)}
+.rung:nth-child(1){margin-right:30%}.rung:nth-child(2){margin-left:10%;margin-right:20%;background:#e8e8ed}.rung:nth-child(3){margin-left:20%;margin-right:10%;background:#d2d2d7}.rung:nth-child(4){margin-left:30%;background:var(--ink);color:#fff}
+.rung:nth-child(4) .mute{color:#a1a1a6}
+.rung .rn{font-size:34px;letter-spacing:-.04em}
+@media(max-width:700px){.rung{margin:0!important}}
+/* position map */
+.mapw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:16px}
+@media(max-width:900px){.mapw{grid-template-columns:minmax(0,1fr)}}
+.pmap{position:relative;aspect-ratio:1/1;background:var(--soft);border-radius:var(--r);overflow:hidden;max-height:620px}
+.pmap .ax{position:absolute;background:#c7c7cc}
+.pmap .ax.x{left:6%;right:6%;top:50%;height:1px}.pmap .ax.y{top:6%;bottom:6%;left:50%;width:1px}
+.pmap .q{position:absolute;font-size:13px;color:var(--mute);max-width:40%}
+.pmap .al{position:absolute;font-size:13px;color:var(--ink);background:var(--soft);padding:2px 6px;border-radius:6px}
+.quad-jo{position:absolute;left:50%;top:50%;right:0;bottom:0;background:#e8e8ed}
+.dot{position:absolute;transform:translate(-50%,-50%);font:inherit;font-size:14px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:99px;padding:7px 12px;cursor:pointer;white-space:nowrap;min-height:36px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.dot.jo{background:var(--ink);color:#fff;border-color:var(--ink);font-size:15px;padding:10px 16px}
+.dot[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:3px}
+@media(max-width:520px){.dot{font-size:12px;padding:5px 9px}.pmap .q{display:none}}
+.plogo{height:64px;display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;width:fit-content;max-width:100%}
+.plogo img{max-height:44px;max-width:100%;width:auto;display:block}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(74px,1fr));gap:8px;margin-top:12px}
+.sw div{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.sw i{display:block;height:62px}
+.sw span{display:block;font-size:12px;padding:6px 8px;color:var(--mute);font-variant-numeric:tabular-nums}
+.pcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.pcols{grid-template-columns:minmax(0,1fr)}}
+.pcols h3{margin-bottom:6px}
+.kv2{margin:0}.kv2 dt{font-size:13px;color:var(--mute);margin-top:12px}.kv2 dd{margin:2px 0 0;font-size:15px}
+.pchips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.src li{padding:0}
+.src a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;text-decoration:none;color:var(--ink);min-height:44px}
+.src a:hover .sn{text-decoration:underline}
+.src .sn{font-size:16px;line-height:1.35}
+.src .sm{grid-column:1;font-size:13px;color:var(--mute)}
+.src .ar{grid-column:2;grid-row:1/3;align-self:center;font-size:18px}
+/* table */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--mute);border-top:0}
+td.c{text-align:center}
+.mk{display:inline-block;width:14px;height:14px;border-radius:50%;border:1.5px solid var(--ink);vertical-align:middle}
+.mk.f{background:var(--ink)}.mk.h{background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
+.mk.o{border-color:#c7c7cc}
+tr.jo td{background:var(--ink);color:#fff}tr.jo .mk{border-color:#fff}tr.jo .mk.f{background:#fff}
+.scroll{overflow-x:auto}
+/* players */
+.pl h3{font-size:24px}
+/* timeline */
+.tl{position:relative;padding-left:34px}
+.tl:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.ti{position:relative;padding:0 0 30px}
+.ti:before{content:"";position:absolute;left:-31px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--ink)}
+.ti.k:before{background:var(--ink)}
+.ti h3{margin-bottom:6px}
+.ti p{color:#3a3a3c;max-width:66ch}
+/* hero journey circle */
+.hj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:900px){.hj{grid-template-columns:minmax(0,1fr)}}
+.ring{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;margin:0 auto}
+.ring .circ{position:absolute;inset:9%;border-radius:50%;border:1px solid #c7c7cc}
+.ring .mid{position:absolute;inset:30%;border-radius:50%;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6%}
+.ring .mid b{font-weight:500;font-size:clamp(15px,2vw,19px)}
+.ring .mid span{font-size:13px;color:var(--mute)}
+.node{position:absolute;transform:translate(-50%,-50%);width:clamp(40px,7vw,54px);height:clamp(40px,7vw,54px);border-radius:50%;border:1px solid var(--ink);background:#fff;font:inherit;font-size:16px;cursor:pointer;color:var(--ink)}
+.node.turn{background:#d2d2d7}
+.node[aria-pressed=true]{background:var(--ink);color:#fff}
+.hjd .big{font-size:clamp(28px,3.4vw,40px);white-space:normal}
+.hjd dl{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin:18px 0 0}
+.hjd dt{font-size:14px;color:var(--mute);margin-top:12px}.hjd dd{margin:0}
+.navs{display:flex;gap:8px;margin-top:20px}
+/* universe */
+.uni{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:900px){.uni{grid-template-columns:minmax(0,1fr)}}
+.orb{position:relative;aspect-ratio:1/1;max-width:540px;width:100%;margin:0 auto}
+.orb button{position:absolute;border-radius:50%;border:0;font:inherit;cursor:pointer;display:flex;justify-content:center;color:var(--ink)}
+.orb .o3{inset:0;background:#fff;box-shadow:inset 0 0 0 1px var(--line);align-items:flex-start;padding-top:7%;font-size:15px}
+.orb .o2{inset:18%;background:#d2d2d7;align-items:flex-start;padding-top:7%;font-size:15px}
+.orb .o1{inset:36%;background:var(--ink);color:#fff;align-items:center;font-size:clamp(13px,1.6vw,16px);padding:4%;text-align:center}
+.orb button[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--ink)}
+.orb .o1[aria-pressed=true]{box-shadow:inset 0 0 0 3px #fff}
+/* is/isn't */
+.isnt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:var(--r);overflow:hidden}
+.isnt>div{padding:12px 22px;border-top:1px solid var(--line);font-size:16px}
+.isnt .h{font-size:14px;color:var(--mute);border-top:0;padding-top:20px}
+.isnt .y{background:var(--soft)}.isnt .n{background:#fff;color:var(--mute);text-decoration:line-through;text-decoration-color:#c7c7cc}
+.arch{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:900px){.arch{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer img{height:28px;vertical-align:middle;margin-right:8px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}tr.jo td{background:none;color:inherit}tr.jo{background:var(--ink);color:#fff;border-radius:12px;padding-inline:10px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio"><img src="img/pavio-branding.png" alt="Pavio"><span>Estratégia de marca · Jordana Kur Nazareth</span></a>
+    <nav aria-label="Blocos do relatório">
+      <a href="#inicio">Início</a><a href="#negocio">Negócio</a><a href="#audiencia">Audiência</a><a href="#valor">Valor</a><a href="#historia">História</a><a href="#fontes">Fontes</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ INÍCIO ============ -->
+<section class="page" id="p-inicio">
+  <div class="wrap hero">
+    <p class="kicker">Jordana Kur Nazareth · Relatório de estratégia de marca</p>
+    <h1>Clareza que supera a crise lado a lado.</h1>
+    <div class="heroimg"><img src="img/jordana.jpg" alt="Jordana Kur Nazareth tomando chimarrão"></div>
+    <div class="herorow"><span>Consultora conselheira do agro · Campo Grande (MS)</span><span>Dezembro de 2026</span></div>
+  </div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv">
+      <h2>A síntese.</h2>
+      <p>O que os quatro blocos dizem juntos.</p>
+    </div>
+    <p class="lead rv" style="font-size:clamp(22px,2.6vw,32px);line-height:1.3;max-width:none;letter-spacing:-.015em">O agro vive um ano de aperto, com recorde de recuperações judiciais e crédito escasso. O produtor de grãos de 50 a 65 anos, à frente da fazenda da família, perde dinheiro sem saber onde. Os concorrentes vendem crescimento e são instituições. A Jordana ocupa o espaço que ninguém ocupa: <span class="mute">uma pessoa, sempre a mesma, que ajuda a perder menos dinheiro e a decidir o próximo passo, ao lado do produtor durante a safra inteira.</span></p>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="g g4 rv">
+      <div class="card"><div class="big">R$ 1,46 tri</div><p class="mute" style="margin-top:10px">valor da produção agropecuária em 2026, queda de 2,6%</p></div>
+      <div class="card ink"><div class="big">1.990</div><p class="mute" style="margin-top:10px">pedidos de recuperação judicial no agro em 2025, recorde (+56%)</p></div>
+      <div class="card"><div class="big">46,7%</div><p class="mute" style="margin-top:10px">dos produtores têm 55 anos ou mais, na janela da sucessão</p></div>
+      <div class="card"><div class="big">4 a 8</div><p class="mute" style="margin-top:10px">clientes por safra bastam para a meta de R$ 20 mil por mês</p></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Quatro pilares.</h2><p>Cada bloco tem sua página, com os diagramas e o detalhamento.</p></div>
+    <div class="g g2">
+      <a class="card pillar rv" href="#negocio"><span class="pn">1 · Negócio</span><h3>Um mercado em aperto pede quem ajude a decidir.</h3><p class="mute">Canvas, cenário do agro, jornada do cliente em 19 etapas e os pontos de atenção do mercado.</p><span class="go">Ver Negócio →</span></a>
+      <a class="card pillar rv" href="#audiencia"><span class="pn">2 · Audiência</span><h3>Pedro Gomes, 55 anos, quer deixar a fazenda de pé para o filho.</h3><p class="mute">Segmentos da cadeia, mapa de empatia, projeção do público em MS e a persona.</p><span class="go">Ver Audiência →</span></a>
+      <a class="card pillar rv" href="#valor"><span class="pn">3 · Valor</span><h3>Pessoa ao lado na crise, um quadrante sem concorrente.</h3><p class="mute">Equação de valor, escada da marca, concorrência, brechas e declaração de posicionamento.</p><span class="go">Ver Valor →</span></a>
+      <a class="card pillar rv" href="#historia"><span class="pn">4 · História</span><h3>Ela já esteve do outro lado da mesa.</h3><p class="mute">História de criação, jornada do herói, crenças, propósito, universo da marca e arquétipo.</p><span class="go">Ver História →</span></a>
+    </div>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="g g3 rv">
+      <div class="card ink" style="grid-column:span 2"><p class="kicker" style="color:#a1a1a6">Posicionamento</p><p class="quote">Para o produtor rural e os profissionais do agro que atravessam um momento de aperto ou de virada, Jordana Kur Nazareth é a consultora conselheira que traz clareza para decidir o próximo passo e perder menos dinheiro.</p></div>
+      <div class="card"><p class="kicker">Arquétipo</p><h3 style="font-size:34px">Mago</h3><p class="mute">com Criador e Sábio</p><p class="kicker" style="margin-top:22px">Brechas</p><span class="tag">Autenticidade</span><span class="tag">Personalização</span><span class="tag">Oposto</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ NEGÓCIO ============ -->
+<section class="page" id="p-negocio">
+  <div class="wrap pagehead">
+    <p class="num">Bloco 1</p>
+    <h1>Negócio.</h1>
+    <p class="lead">O produtor precisa de alguém que o ajude a ler o próprio negócio antes de decidir. É o momento do mercado, e é o que a Jordana faz.</p>
+  </div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>Canvas do modelo de negócio.</h2><p>Uma consultoria de uma pessoa, com sistemas sob medida e contrato de uma safra.</p></div>
+    <div class="canvas rv">
+      <div class="cv c-par" style="background:#fff"><h4>Parcerias-chave</h4><p>Parceria familiar na operação</p><p style="margin-top:8px">Clientes atuais, que indicam</p><p style="margin-top:8px">Contadores e advogados do agro</p></div>
+      <div class="cv c-ati" style="background:#fff"><h4>Atividades-chave</h4><p>Planejamento do cliente · sistemas de gestão · financeiro e documental · contratos · acompanhamento diário</p></div>
+      <div class="cv c-rec" style="background:#fff"><h4>Recursos-chave</h4><p>Conhecimento e trajetória · computador · telefone · internet</p></div>
+      <div class="cv c-pro key"><h4>Proposta de valor</h4><p style="font-size:20px;line-height:1.3">Clareza de como perder menos dinheiro e decidir o próximo passo.</p><p style="margin-top:12px"><span class="tag">Organização</span><span class="tag">Custo real</span><span class="tag">Economia</span><span class="tag">Profissionalização</span><span class="tag">Tecnologia sob medida</span></p></div>
+      <div class="cv c-rel" style="background:#fff"><h4>Relacionamento</h4><p>Relacionamento próximo e indicação · visitas presenciais · WhatsApp para atendimento e atualizações</p></div>
+      <div class="cv c-can" style="background:#fff"><h4>Canais</h4><p>Indicação e relacionamento · Instagram mais natural · WhatsApp funcional · LinkedIn para parcerias</p></div>
+      <div class="cv c-seg" style="background:#fff"><h4>Segmentos</h4><p>Produtor rural e grupos familiares</p><p style="margin-top:8px">Consultores e vendedores do agro</p><p style="margin-top:8px">Profissionais da cadeia</p></div>
+      <div class="cv c-cus" style="background:#fff"><h4>Estrutura de custos</h4><p>Ferramentas tecnológicas (cerca de USD 300/mês) · deslocamento para visitas</p></div>
+      <div class="cv c-rei" style="background:#fff"><h4>Fontes de receita</h4><p>Consultoria com sistema integrado. Hoje R$ 5 a 10 mil/mês. <b style="font-weight:500">Meta: R$ 20 mil/mês.</b></p></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>O cenário do agro.</h2><p>Um setor gigante em ano de retração, com o produtor endividado e à espera de quem ajude a reorganizar.</p></div>
+    <div class="g g2">
+      <div class="card rv">
+        <h3>Pedidos de recuperação judicial no agro</h3><p class="mute">Serasa Experian</p>
+        <div style="margin-top:18px">
+          <div class="bar"><span class="l">2023</span><div class="t" data-w="26.8" style="width:0">534</div></div>
+          <div class="bar"><span class="l">2024</span><div class="t" data-w="63.9" style="width:0">1.272</div></div>
+          <div class="bar"><span class="l">2025</span><div class="t k" data-w="100" style="width:0">1.990</div></div>
+        </div>
+        <p style="margin-top:16px">Mato Grosso do Sul é o 4º estado em pedidos (216). Mato Grosso lidera (332). <span class="mute">8,2% dos produtores têm atrasos acima de 180 dias.</span></p>
+      </div>
+      <div class="g" style="grid-template-columns:minmax(0,1fr)">
+        <div class="card rv"><div class="big">R$ 3,20 tri</div><p class="mute" style="margin-top:8px">PIB do agronegócio em 2025, 25,1% do PIB brasileiro. Projeção de recuo em 2026.</p></div>
+        <div class="card rv"><div class="big">R$ 83,5 bi</div><p class="mute" style="margin-top:8px">valor da produção de MS em 2026: soja R$ 30,7 bi e bovinos R$ 23,3 bi. MT lidera o país com R$ 216 bi.</p></div>
+      </div>
+    </div>
+    <div class="g g4" style="margin-top:16px">
+      <div class="card rv"><h3>Digital, pouca gestão</h3><p class="mute">84% usam tecnologia digital, só 22% usam apps de gestão. A demanda está em quem traduz a ferramenta para o negócio.</p></div>
+      <div class="card rv"><h3>Redes já são canal</h3><p class="mute">57,5% se informam por redes sociais; WhatsApp é citado por mais da metade dos produtores.</p></div>
+      <div class="card rv"><h3>IA virou commodity</h3><p class="mute">83% das agtechs usam IA. O diferencial está no conselho e no contexto, não na ferramenta.</p></div>
+      <div class="card rv"><h3>Sucessão em pauta</h3><p class="mute">90% das propriedades são familiares e só 30% chegam à segunda geração.</p></div>
+    </div>
+    <div class="card ink rv" style="margin-top:16px"><p class="quote">2026 e 2027 combinam produtores apertados, que precisam reorganizar dívida e custos, com uma retomada que vai premiar quem chegar organizado. A marca se posiciona nas duas pontas: <span style="color:#a1a1a6">sair do aperto e preparar o próximo passo.</span></p></div>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>A jornada do cliente.</h2><p>Dezenove etapas, do primeiro contato ao cliente promotor. Toque em uma etapa para ver o detalhe.</p></div>
+    <div class="phases rv" id="phases"></div>
+    <div class="detail rv" id="stepd" aria-live="polite"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Objetivos do projeto.</h2><p>Cada objetivo tem um indicador para acompanhar.</p></div>
+    <div class="g g3" id="objs"></div>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>Pontos de atenção do mercado.</h2><p>Toque em cada cartão para ver o que ele muda na marca.</p></div>
+    <div class="g g3" id="attn"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="card ink rv">
+      <p class="kicker" style="color:#a1a1a6">Objetivo principal</p>
+      <p class="quote">Posicionar Jordana Kur Nazareth como a consultora conselheira do agro que traz clareza para o produtor decidir o próximo passo e perder menos dinheiro, com um sistema de comunicação de marca pessoal que gere demanda fora da rede de indicação.</p>
+    </div>
+    <div class="g g4" style="margin-top:16px">
+      <div class="card rv"><h3>Posicionamento</h3><p class="mute">Declaração de marca pessoal validada.</p></div>
+      <div class="card rv"><h3>Segmento de entrada</h3><p class="mute">Produtor em transição e grupo familiar, com o consultor independente como canal.</p></div>
+      <div class="card rv"><h3>Linha editorial</h3><p class="mute">Instagram, WhatsApp e LinkedIn com a Jordana à frente.</p></div>
+      <div class="card rv"><h3>Apresentação comercial</h3><p class="mute">Material para quem ainda não a conhece.</p></div>
+    </div>
+    <div class="next"><span class="mute">Próximo bloco</span><a href="#audiencia">Audiência <span>→</span></a></div>
+  </div></div>
+</section>
+
+<!-- ============ AUDIÊNCIA ============ -->
+<section class="page" id="p-audiencia">
+  <div class="wrap pagehead">
+    <p class="num">Bloco 2</p>
+    <h1>Audiência.</h1>
+    <p class="lead">O que une o público não é o cargo, é o momento: aperto financeiro, incerteza e a necessidade de se reinventar.</p>
+  </div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>Quatro grupos na cadeia.</h2><p>O Topo decide e paga. O Intermediário e o Operacional são clientes e também o caminho de indicação até o Topo.</p></div>
+    <div class="layers rv">
+      <div class="layer"><div><span class="mute" style="font-size:14px">1 · Topo</span><h3>Produtor rural e grupo familiar</h3></div><p class="mute">Em transição, por consequência e tradicional. Cerca de 5 milhões de estabelecimentos no Brasil.</p><p class="role">Cliente prioritário: contrata e fica uma safra</p></div>
+      <div class="layer"><div><span class="mute" style="font-size:14px">2 · Intermediário</span><h3>Quem conecta ao mercado</h3></div><p class="mute">Consultor independente, revenda de insumos, corretor, cerealista. Agrônomos são fonte de decisão para 56% dos produtores.</p><p class="role">Cliente secundário e principal canal</p></div>
+      <div class="layer"><div><span class="mute" style="font-size:14px">3 · Operacional</span><h3>Braço de ação</h3></div><p class="mute">Contador parceiro, advogado do agro, terceirizadoras.</p><p class="role">Parceiro que indica e complementa</p></div>
+      <div class="layer"><div><span class="mute" style="font-size:14px">4 · Paralelo</span><h3>Tecnologia</h3></div><p class="mute">Consumidor de SaaS, pecuarista, manejo de pastagem.</p><p class="role">Futuro, quando houver equipe</p></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Mapa de empatia.</h2><p>O ponto de partida do produtor, nas palavras do workshop: "cego no tiroteio".</p></div>
+    <div class="emp rv">
+      <div class="card"><h3>Vê e ouve</h3><p class="mute">Política, clima, guerras, dólar, endividamento e, por fim, tecnologia. Fé, a fazenda, pessoas próximas.</p></div>
+      <div class="card"><h3>Diz</h3><p class="mute">"Mais um ano difícil." "Temos que trabalhar."</p></div>
+      <div class="card"><h3>Faz</h3><p class="mute">Levanta cedo, acompanha plantio e aplicações, passa na revenda, negocia, "respira a cadeia".</p></div>
+      <div class="card"><h3>Tarefas</h3><p class="mute">Fechar a torneira, identificar onde perde, produzir mais com o que tem, continuar na crise.</p></div>
+      <div class="card center"><p style="font-size:14px;color:#a1a1a6">Produtor</p><h3 style="font-size:26px">Cego no tiroteio</h3></div>
+      <div class="card"><h3>Dores e medos</h3><p class="mute">Não chover, perder a lavoura, não pagar credores, família atingida, reputação destruída.</p></div>
+      <div class="card"><h3>Analgésicos</h3><p class="mute">Antecipar problemas, encarar e desenhar possibilidades, conhecimento aplicado, enxugar investimentos.</p></div>
+      <div class="card"><h3>Ganhos</h3><p class="mute">Legado para a próxima geração, tranquilidade, rentabilidade, continuar a atividade.</p></div>
+      <div class="card"><h3>Vitaminas</h3><p class="mute">Dados organizados, apoio à decisão, informação completa do produtor, relatórios precisos.</p></div>
+    </div>
+    <div class="atob rv" style="margin-top:16px">
+      <div class="card"><p class="kicker">Ponto A</p><h3 style="font-size:26px">Cego no tiroteio</h3><p class="mute">Desorientado, endividado e cheio de incertezas.</p></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="card ink"><p class="kicker" style="color:#a1a1a6">Ponto B</p><h3 style="font-size:26px">No comando, com clareza</h3><p class="mute">Produzindo, pagando as contas, com a saúde mental e a família preservadas.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>O público em MS.</h2><p>Estimativa de ordem de grandeza para o Grupo Topo. Basta converter cerca de 1% dos produtores qualificados por safra.</p></div>
+    <div class="fun rv">
+      <div class="fs" style="width:100%"><span>Produtores de soja em MS</span><b>7,5 a 10 mil</b></div>
+      <div class="fs" style="width:86%"><span>Com 55 anos ou mais (46,7%)</span><b>3,5 a 4,7 mil</b></div>
+      <div class="fs" style="width:72%;background:#d2d2d7"><span>Gestão profissional, aberta a consultoria</span><b>700 a 940</b></div>
+      <div class="fs" style="width:58%;background:#c7c7cc"><span>Em aperto severo, com urgência</span><b>60 a 80</b></div>
+      <div class="fs k" style="width:44%"><span>Capacidade por safra</span><b>4 a 8</b></div>
+    </div>
+    <p class="rv" style="margin-top:22px;text-align:center;font-size:clamp(19px,2vw,24px)">O mercado não é a restrição. <span class="mute">Alcance e confiança são.</span></p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Persona.</h2><p>O consumidor ideal, refinado a partir do workshop e validado com dados abertos.</p></div>
+    <div class="persona rv">
+      <div class="pphoto"><img src="img/pedro.jpg" alt="Pedro Gomes, persona"><div class="cap"><h3>Pedro Gomes, 55</h3><p class="mute" style="font-size:15px">Produtor de soja e milho · Maracaju (MS)</p></div></div>
+      <div class="g" style="grid-template-columns:minmax(0,1fr)">
+        <div class="card ink"><p class="quote">"Eu não quero ser o último da família a tocar essa terra."</p></div>
+        <div class="card">
+          <dl class="kv">
+            <dt>Família</dt><dd>Casado, 3 filhos. O mais velho já está com ele na gestão, em transição.</dd>
+            <dt>Renda</dt><dd>Cerca de R$ 30 mil/mês líquidos</dd>
+            <dt>Rotina</dt><dd>Acorda cedo, chimarrão com o gerente, confere as aplicações, passa o dia entre lavoura, revenda e banco.</dd>
+            <dt>Momento</dt><dd>Depois de safras apertadas, sente que perde dinheiro sem saber onde. Precisa organizar o negócio para passar ao filho, mas desconfia de quem vem de fora com solução pronta.</dd>
+          </dl>
+        </div>
+        <div class="card">
+          <div class="tabs" role="tablist" id="ptabs"></div>
+          <ul class="clean" id="plist" aria-live="polite"></ul>
+        </div>
+      </div>
+    </div>
+    <div class="g g4" style="margin-top:16px">
+      <div class="card rv"><h3>Onde encontrá-lo</h3><p class="mute">Revendas, eventos de multinacionais, reuniões de produtores, WhatsApp, gerente do banco.</p></div>
+      <div class="card rv"><h3>Como compra</h3><p class="mute">Pé no chão, a prazo, no crédito do custeio. Relação antiga com vendedores.</p></div>
+      <div class="card rv"><h3>Objeções</h3><p class="mute">"Mais uma despesa." "Ninguém de fora entende minha fazenda." "Não quero expor meus números."</p></div>
+      <div class="card ink rv"><h3>Gatilhos</h3><p class="mute">Véspera de custeio ou renegociação, safra frustrada, entrada do filho na gestão, indicação de confiança.</p></div>
+    </div>
+    <p class="mute rv" style="margin-top:14px;font-size:15px">Palavras-chave: legado · família · safra · custeio · dívida · sucessão · confiança · pé no chão · status discreto</p>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>Qual é o momento do seu cliente?</h2><p>Escolha uma situação e veja como a marca entra nela.</p></div>
+    <div class="card rv" style="background:#fff">
+      <div class="opts" id="quiz"></div>
+      <div id="quizr" aria-live="polite" style="margin-top:18px"></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="valid rv">
+      <h3>Para validar com a Jordana</h3>
+      <ul>
+        <li>Renda da persona e tíquete médio: confirmar com a pesquisa interna com clientes já atendidos.</li>
+        <li>Abertura do sucessor: 90% dos herdeiros preferem gestão só familiar. A mensagem para a nova geração deve falar de legado e controle, e a porta de entrada pelo pai aberto tende a ser mais receptiva.</li>
+      </ul>
+      <p class="mute" style="margin-top:10px;font-size:15px">Próximo passo: pesquisa curta por WhatsApp com clientes atuais (perfil, momento da contratação, resultado, percepção e canais).</p>
+    </div>
+    <div class="next"><span class="mute">Próximo bloco</span><a href="#valor">Valor <span>→</span></a></div>
+  </div></div>
+</section>
+
+<!-- ============ VALOR ============ -->
+<section class="page" id="p-valor">
+  <div class="wrap pagehead">
+    <p class="num">Bloco 3</p>
+    <h1>Valor.</h1>
+    <p class="lead">Há uma camada de produtores e profissionais grandes demais para fazer sozinhos e pequenos demais para as consultorias de porte. É ali que a Jordana entra.</p>
+  </div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>Equação de valor.</h2><p>O valor pesa mais no emocional do que no funcional, e o maior custo do cliente é psicológico: encarar a realidade.</p></div>
+    <div class="eq rv">
+      <div class="card" style="background:#fff">
+        <p class="kicker">Benefícios</p>
+        <div class="eqrow"><b>Funcionais</b><div>Organização, dados para decidir, planejamento, processos otimizados, ajustes rápidos<div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div></div>
+        <div class="eqrow"><b>Emocionais</b><div>Tranquilidade, ser compreendido, amparado, seguro, confiante, encorajado<div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div></div>
+        <div class="eqrow"><b>Simbólicos</b><div>Abrir o jogo "sem filtro", estruturado, relevante, ter "alguém maior" ao lado<div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div></div>
+      </div>
+      <div class="op" aria-hidden="true">÷</div>
+      <div class="card ink">
+        <p class="kicker" style="color:#a1a1a6">Custos</p>
+        <div class="eqrow"><b>Financeiro</b><div>Fazenda: R$ 5 a 10 mil por mês. Profissionais da cadeia: fixo mais percentual</div></div>
+        <div class="eqrow"><b>Tempo</b><div>Acesso imediato, logo após o contrato</div></div>
+        <div class="eqrow"><b>Psicológico</b><div>Encarar a realidade e assumir a própria situação. <span style="color:#a1a1a6">É a principal objeção: a comunicação torna seguro admitir o problema.</span></div></div>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Quanto custa decidir no escuro?</h2><p>Simulação ilustrativa para conversas comerciais: mova os controles e veja a ordem de grandeza da perda.</p></div>
+    <div class="calc rv">
+      <div class="card">
+        <div class="field"><label for="ha">Área plantada <output id="oha"></output></label><input type="range" id="ha" min="100" max="5000" step="50" value="1000"></div>
+        <div class="field"><label for="cu">Custo de produção por hectare <output id="ocu"></output></label><input type="range" id="cu" min="2000" max="9000" step="250" value="5000"></div>
+        <div class="field"><label for="pc">Perda por ineficiência <output id="opc"></output></label><input type="range" id="pc" min="1" max="10" step="0.5" value="3"></div>
+        <p class="mute" style="font-size:14px">Valores de exemplo. A perda real aparece no diagnóstico de cada fazenda.</p>
+      </div>
+      <div class="card ink res">
+        <p class="kicker" style="color:#a1a1a6">Perda estimada na safra</p>
+        <div class="big" id="loss"></div>
+        <p style="margin-top:16px;color:#d2d2d7">Equivale a <b style="color:#fff;font-weight:500" id="months"></b> de acompanhamento, na faixa de R$ 5 a 10 mil por mês.</p>
+        <p style="margin-top:22px;font-size:clamp(20px,2.2vw,26px);line-height:1.3">Perder menos é o primeiro passo para voltar a crescer.</p>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>Escada da marca.</h2><p>Do que ela comprova ao que ela significa.</p></div>
+    <div class="ladder rv">
+      <div class="rung" style="background:#fff"><span class="rn">1</span><div><h3>Atributos</h3><p class="mute">Gestão desde 2006 · 8 anos organizando a consultoria de uma integradora agrícola, de 150 mil para 450 mil ha · viveu a crise do lado do produtor · sistemas sob medida · presença diária na safra</p></div></div>
+      <div class="rung" style="background:#e8e8ed"><span class="rn">2</span><div><h3>Benefício funcional</h3><p class="mute">Saber onde está perdendo dinheiro, com dados organizados e um plano para a safra</p></div></div>
+      <div class="rung"><span class="rn">3</span><div><h3>Benefício emocional</h3><p class="mute" style="color:#3a3a3c">Tranquilidade e a sensação de ser compreendido e amparado no pior momento</p></div></div>
+      <div class="rung"><span class="rn">4</span><div><h3>Essência</h3><p class="mute">Clareza que supera a crise lado a lado</p></div></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>O diferencial é ela.</h2><p>Todos os motivos de escolha dependem de proximidade e presença, que as concorrentes de porte não conseguem oferecer.</p></div>
+    <div class="card rv" style="padding:clamp(8px,1.6vw,18px)">
+      <table class="stack">
+        <thead><tr><th>Dimensão</th><th>Concorrentes</th><th>Jordana</th></tr></thead>
+        <tbody>
+          <tr><td>Escala</td><td>Equipes grandes, alcance nacional e global</td><td><b style="font-weight:500">Uma pessoa, sempre a mesma, presença diária na safra</b></td></tr>
+          <tr><td>Foco</td><td>Gado, SaaS, estudos de mercado</td><td><b style="font-weight:500">Gestão unificada: finanças, documentos, dívida e processos num lugar só</b></td></tr>
+          <tr><td>Comunicação</td><td>Institucional, de empresa</td><td><b style="font-weight:500">Linguagem de quem viveu o problema</b></td></tr>
+          <tr><td>Tecnologia</td><td>Plataforma é o produto</td><td><b style="font-weight:500">Sistema sob medida a serviço do conselho</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>Mapa da marca.</h2><p>Dois eixos separam a Jordana de todos: quem entrega e o que se promete. Toque em cada player para ver o posicionamento, a identidade verbal e a visual.</p></div>
+    <div class="mapw rv">
+      <div class="pmap" id="pmap" style="background:#fff">
+        <div class="quad-jo"></div>
+        <div class="ax x"></div><div class="ax y"></div>
+        <span class="al" style="left:50%;top:2%;transform:translateX(-50%);background:#fff">Ganhar mais</span>
+        <span class="al" style="left:50%;bottom:2%;transform:translateX(-50%);background:#e8e8ed">Perder menos</span>
+        <span class="al" style="left:2%;top:50%;transform:translateY(-50%);background:#fff">Institucional</span>
+        <span class="al" style="right:2%;top:50%;transform:translateY(-50%);background:#e8e8ed">Pessoal</span>
+        <span class="q" style="left:8%;top:9%">Empresa que faz crescer</span>
+        <span class="q" style="right:8%;top:9%;text-align:right">Pessoa que faz crescer</span>
+        <span class="q" style="left:8%;bottom:9%">Empresa que protege</span>
+        <span class="q" style="right:8%;bottom:9%;text-align:right">Pessoa ao lado na crise</span>
+      </div>
+      <div class="card" id="pinfo" aria-live="polite"></div>
+    </div>
+    <div id="pdet" class="rv" style="margin-top:16px" aria-live="polite"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Brechas de diferenciação.</h2><p>Os concorrentes ocupam escala e autoridade. Ficam livres justamente as brechas que a Jordana sustenta.</p></div>
+    <div class="card rv scroll" style="padding:clamp(8px,1.6vw,18px)">
+      <table id="gaps" style="min-width:640px"></table>
+      <p class="mute" style="font-size:13px;margin:12px 10px 4px"><span class="mk f"></span> ocupa &nbsp; <span class="mk h"></span> parcial &nbsp; <span class="mk o"></span> livre</p>
+    </div>
+    <div class="g g3" style="margin-top:16px">
+      <div class="card ink rv"><p class="kicker" style="color:#a1a1a6">Principal</p><h3 style="font-size:28px">Autenticidade</h3><p class="mute">Nenhum concorrente tem um rosto que viveu a crise do lado do produtor. Trajetória real, valores firmes, sem promessas vazias.</p></div>
+      <div class="card rv"><p class="kicker">Complementar</p><h3 style="font-size:28px">Personalização</h3><p class="mute">Sempre a Jordana, sem troca de analista. Sistemas sob medida e uma safra inteira com o mesmo cliente.</p></div>
+      <div class="card rv"><p class="kicker">Complementar</p><h3 style="font-size:28px">Oposto</h3><p class="mute">O mercado promete produtividade e glamour. Ela fala de perder menos dinheiro e da verdade sobre a crise.</p></div>
+    </div>
+    <p class="rv" style="margin-top:28px;font-size:clamp(20px,2.4vw,28px);letter-spacing:-.015em;text-align:center">"É melhor ser líder em uma brecha pequena do que secundário em uma grande."</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Declaração de posicionamento.</h2><p>Sempre a Jordana, sempre perder menos. Os dois eixos juntos em cada mensagem.</p></div>
+    <div class="card ink rv"><p class="quote">Para o produtor rural e os profissionais do agro que atravessam um momento de aperto ou de virada, Jordana Kur Nazareth é a consultora conselheira que traz clareza para decidir o próximo passo e perder menos dinheiro. Ela já viveu a crise do lado do produtor e acompanha cada safra de perto, com gestão unificada e sistemas sob medida, e não com fórmulas prontas.</p></div>
+    <div class="g g4" style="margin-top:16px">
+      <div class="card rv"><p class="kicker">Público</p><p>Produtor em aperto ou em transição e profissionais independentes da cadeia</p></div>
+      <div class="card rv"><p class="kicker">Categoria</p><p>Consultoria de gestão e decisão para o agro, marca pessoal</p></div>
+      <div class="card rv"><p class="kicker">Benefício</p><p>Clareza para decidir e perder menos dinheiro</p></div>
+      <div class="card rv"><p class="kicker">Diferença</p><p>Pessoa em vez de instituição; crise e decisão em vez de crescimento; acesso imediato</p></div>
+    </div>
+    <div class="valid rv" style="margin-top:16px">
+      <h3>Para validar com a Jordana</h3>
+      <ul><li>Texto final da declaração de posicionamento.</li><li>Atributos da escada da marca, em especial quanto da trajetória pessoal entra na comunicação.</li></ul>
+    </div>
+    <div class="next"><span class="mute">Próximo bloco</span><a href="#historia">História <span>→</span></a></div>
+  </div></div>
+</section>
+
+<!-- ============ HISTÓRIA ============ -->
+<section class="page" id="p-historia">
+  <div class="wrap pagehead">
+    <p class="num">Bloco 4</p>
+    <h1>História.</h1>
+    <p class="lead">Ela não fala da crise como quem estuda de fora. A consultoria nasceu de pedido, não de um plano de venda.</p>
+  </div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>História de criação.</h2><p>"Foi algo natural. Sem buscar."</p></div>
+    <div class="tl rv">
+      <div class="ti"><h3>2006 · Administração por dentro</h3><p>Formada em Administração, passa por varejo e atacado e aprende sistemas do erro ao atendimento.</p></div>
+      <div class="ti"><h3>Oito anos na integradora agrícola</h3><p>Organiza o setor de consultoria: entra com 150 mil hectares e sai com 450 mil. Única mulher do administrativo, é a ponte entre o escritório e o produtor.</p></div>
+      <div class="ti"><h3>Do outro lado da mesa</h3><p>Com o marido, toca lavoura e uma prestadora de serviços agrícolas. Vive a crise do lado do produtor: crédito escasso, contas apertadas, decisões difíceis todos os dias.</p></div>
+      <div class="ti"><h3>Recomeço</h3><p>No Paraguai, os serviços com máquinas dão fôlego para continuar. Estuda inteligência artificial e começa a montar sistemas simples de gestão.</p></div>
+      <div class="ti k"><h3>A virada veio de fora</h3><p>Um amigo consultor pede: "Se você vier comigo, eu consigo." Ela aceita na hora. Os clientes dele pedem o mesmo, e a consultoria nasce sem que ela a ofereça.</p></div>
+      <div class="ti k"><h3>Hoje · Campo Grande (MS)</h3><p>De volta ao Brasil para atender presencialmente, no momento de se abrir para o mercado. "Mesmo crescendo, não mudar o pensamento."</p></div>
+    </div>
+    <div class="card ink rv" style="margin-top:8px"><p class="quote">A virada dela foi aceitar ajuda e voltar a agir antes de a crise terminar. <span style="color:#a1a1a6">É a mesma virada que ela oferece ao cliente.</span></p></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>A jornada do herói.</h2><p>O herói é o cliente. A Jordana é a guia que já fez a travessia e volta para conduzir o produtor.</p></div>
+    <div class="hj rv">
+      <div class="ring" id="ring"><div class="circ"></div><div class="mid"><b>Pedro Gomes</b><span>de "sozinho e no escuro" a "no comando e com clareza"</span></div></div>
+      <div class="card hjd" id="hjd" aria-live="polite"></div>
+    </div>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>A história, contada como fábula.</h2><p>Para usar em apresentação, vídeo e conteúdo.</p></div>
+    <div class="g g2">
+      <div class="card rv" style="background:#fff"><p>Pedro sempre tocou a fazenda como o pai tocava: no olho, na palavra e no cafezinho com o contador. Por anos, safra boa cobriu qualquer buraco. Até que a safra virou. O diesel subiu, o adubo subiu, o preço caiu, e o gerente do banco parou de atender no primeiro toque.</p><p>Ele tentou sozinho. Rolou a dívida, cortou onde dava, não contou nem para a família o tamanho do aperto. Consultoria, pensava, era coisa de fazenda grande.</p></div>
+      <div class="card rv" style="background:#fff"><p>Foi um vizinho quem falou da Jordana. Ela não chegou com fórmula nem com planilha pronta. Perguntou a história dele e aonde ele queria chegar. Disse que já tinha estado daquele lado da mesa. Pedro abriu os números, todos.</p><p>Pela primeira vez, ele sabia quanto estava perdendo, onde e o que fazer no dia seguinte. A safra fechou perdendo menos. Quando o vizinho reclamou da conta que não fechava, Pedro já sabia o que dizer: <b style="font-weight:500">"Liga para a Jordana."</b></p></div>
+    </div>
+    <div class="g g4" style="margin-top:16px">
+      <div class="card rv" style="background:#fff"><p class="kicker">Vilão externo</p><p>O aperto: custos, juros, crédito escasso, clima, dívida em bola de neve</p></div>
+      <div class="card rv" style="background:#fff"><p class="kicker">Vilão interno</p><p>A falta de clareza, a solidão da decisão e a vergonha de abrir os números</p></div>
+      <div class="card rv" style="background:#fff"><p class="kicker">Vilão filosófico</p><p>O agro de glamour, pedir ajuda como fraqueza e os gurus de fórmula pronta</p></div>
+      <div class="card ink rv"><p class="kicker" style="color:#a1a1a6">O plano</p><p>1. Conversa e diagnóstico<br>2. Sistema e plano da safra<br>3. Acompanhamento até fechar</p></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Sistema de crenças.</h2><p>Toque em cada crença para ver a frase de comunicação.</p></div>
+    <div class="g g3" id="beliefs"></div>
+    <div class="card ink rv" style="margin-top:16px"><p class="kicker" style="color:#a1a1a6">Visão de mundo</p><p class="quote">Construir um legado relevante e um futuro íntegro, presente em todo o Brasil, inspirando as pessoas a darem um passo a mais na jornada delas.</p></div>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>Propósito.</h2><p>Entender a fundo as pessoas e o negócio delas para devolver clareza e tranquilidade.</p></div>
+    <div class="g g4 rv">
+      <div class="card" style="background:#fff"><p class="kicker">Habilidades</p><p>Proatividade, entender a necessidade e o "a mais", empatia</p></div>
+      <div class="card" style="background:#fff"><p class="kicker">Paixão</p><p>Compreender a cabeça das pessoas e desvendar os mistérios do agro</p></div>
+      <div class="card" style="background:#fff"><p class="kicker">Interesses</p><p>Tecnologia, o agro em tudo, mentalidade e neurociência</p></div>
+      <div class="card" style="background:#fff"><p class="kicker">Impacto</p><p>Pessoas com mais tempo para si e mais tranquilidade</p></div>
+    </div>
+    <div class="card ink rv" style="margin-top:16px"><p class="quote">Trazer clareza para quem vive do agro decidir o próximo passo, e devolver a essas pessoas tempo e tranquilidade.</p></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Personalidade e tom de voz.</h2><p>"Não consigo ser duas pessoas." A marca é ela, do jeito que ela é.</p></div>
+    <div class="g g2">
+      <div class="isnt rv">
+        <div class="h y">Ela é</div><div class="h n" style="text-decoration:none">Mas não é</div>
+        <div class="y">Franca e transparente</div><div class="n">Dura ou fria</div>
+        <div class="y">Prática e rápida</div><div class="n">Apressada, sem ouvir</div>
+        <div class="y">Firme nos valores</div><div class="n">Autoritária</div>
+        <div class="y">Curiosa por tecnologia e pessoas</div><div class="n">Guru de IA</div>
+        <div class="y">Próxima, mão na massa</div><div class="n">Influencer ou palestrante</div>
+        <div class="y">Realista sobre a crise</div><div class="n">Pessimista ou dramática</div>
+      </div>
+      <div class="card ink rv"><p class="kicker" style="color:#a1a1a6">Tom de voz</p>
+        <ul class="clean">
+          <li>Primeira pessoa, frases curtas</li>
+          <li>Perguntas diretas: "qual é o seu próximo passo?"</li>
+          <li>Vocabulário do campo</li>
+          <li>Números concretos no lugar de adjetivos</li>
+          <li>Pode dizer "não sei" e "isso eu não atendo"</li>
+          <li>Nunca promete resultado multiplicado</li>
+        </ul>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band soft"><div class="wrap">
+    <div class="secthead rv"><h2>Universo da marca.</h2><p>A comunicação abre pelo que o público reconhece e leva até o motivo para escolher a Jordana. Toque nas camadas.</p></div>
+    <div class="uni rv">
+      <div class="orb" id="orb">
+        <button class="o3" data-k="3">Identidade estendida</button>
+        <button class="o2" data-k="2">Identidade</button>
+        <button class="o1" data-k="1">Clareza que supera a crise lado a lado</button>
+      </div>
+      <div class="card" style="background:#fff" id="orbd" aria-live="polite"></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="secthead rv"><h2>Arquétipo.</h2><p>Mago predominante, com Criador e Sábio. Na jornada do herói, a guia que transforma.</p></div>
+    <div class="arch rv">
+      <div class="card ink"><p class="kicker" style="color:#a1a1a6">Predominante</p><h3 style="font-size:clamp(40px,5vw,64px);letter-spacing:-.04em">Mago</h3><p style="margin-top:14px">Faz o cliente sair do lugar. Revela o que estava invisível nos números e conduz o momento da virada.</p><p class="mute" style="margin-top:14px">Transforma, mas não faz milagre: a mágica é a clareza.</p></div>
+      <div class="card"><p class="kicker">Complementar</p><h3 style="font-size:32px">Criador</h3><p style="margin-top:10px">Constrói sistemas sob medida, a fazenda organizada do tamanho dela.</p><p class="mute" style="margin-top:10px">O sistema serve à consultoria.</p></div>
+      <div class="card"><p class="kicker">Complementar</p><h3 style="font-size:32px">Sábio</h3><p style="margin-top:10px">Diagnóstico, leitura do momento, ensina a ler os números.</p><p class="mute" style="margin-top:10px">Conselheira, nunca professoral.</p></div>
+    </div>
+    <div class="valid rv" style="margin-top:16px">
+      <h3>Para validar com a Jordana</h3>
+      <ul><li>Texto final da declaração de propósito.</li><li>Quanto da história pessoal a marca expõe publicamente, com revisão antes de publicar.</li></ul>
+    </div>
+    <div class="next"><span class="mute">Referências</span><a href="#fontes">Fontes <span>→</span></a></div>
+  </div></div>
+</section>
+
+<!-- ============ FONTES ============ -->
+<section class="page" id="p-fontes">
+  <div class="wrap pagehead">
+    <p class="num">Referências</p>
+    <h1>Fontes.</h1>
+    <p class="lead">36 fontes abertas de pesquisa, consultadas em 30 de novembro de 2026. Toque em qualquer uma para abrir.</p>
+  </div>
+  <div class="band soft"><div class="wrap">
+    <div class="g g2"><div class="card rv" style="background:#fff"><h3 style="margin-bottom:6px">Mercado e economia do agro</h3><ul class="clean src"><li><a href="https://cnabrasil.org.br/noticias/cna-e-cepea-apontam-crescimento-de-12-2-do-pib-do-agronegocio-em-2025" target="_blank" rel="noopener noreferrer"><span class="sn">PIB do agronegócio em 2025</span><span class="sm">CNA/Cepea · cnabrasil.org.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://cnabrasil.org.br/storage/arquivos/pdf/PIB-41tri2026-5.AGOSTO.2026.pdf" target="_blank" rel="noopener noreferrer"><span class="sn">PIB do agronegócio, 1º trimestre de 2026 e projeção (PDF)</span><span class="sm">CNA/Cepea · cnabrasil.org.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.agrolink.com.br/noticias/agro-amplia-peso-na-economia-brasileira_513640.html" target="_blank" rel="noopener noreferrer"><span class="sn">Agro amplia peso na economia brasileira</span><span class="sm">Agrolink · agrolink.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.itatiaia.com.br/agro/agro-deve-faturar-r-146-trilhao-em-2026-queda-de-26-sobre-o-ano-anterior/" target="_blank" rel="noopener noreferrer"><span class="sn">VBP 2026 e projeção 2027 (Mapa)</span><span class="sm">Itatiaia · itatiaia.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.cnnbrasil.com.br/agro/vbp-da-agropecuaria-chega-a-r-139-trilhao-em-julho-de-2026/" target="_blank" rel="noopener noreferrer"><span class="sn">VBP da agropecuária em julho de 2026</span><span class="sm">CNN Brasil · cnnbrasil.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://correiodoestado.com.br/economia/producao-do-agro-de-ms-cresce-e-e-avaliada-em-r-834-bilhoes/471532/" target="_blank" rel="noopener noreferrer"><span class="sn">Valor da produção de Mato Grosso do Sul</span><span class="sm">Correio do Estado · correiodoestado.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.revistacultivar.com.br/noticias/distribuicao-de-insumos-agropecuarios-fatura-rdollar-171-bi-em-2025" target="_blank" rel="noopener noreferrer"><span class="sn">Distribuição de insumos fatura R$ 171 bi em 2025 (Andav/Cepea)</span><span class="sm">Revista Cultivar · revistacultivar.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li></ul></div><div class="card rv" style="background:#fff"><h3 style="margin-bottom:6px">Crédito e endividamento</h3><ul class="clean src"><li><a href="https://www.serasaexperian.com.br/sala-de-imprensa/agronegocios/recuperacao-judicial-agro-fecha-2025-com-quase-2-mil-solicitacoes-do-recurso-e-registra-maior-acumulado-da-serie-historica-revela-serasa-experian/" target="_blank" rel="noopener noreferrer"><span class="sn">Recuperação judicial no agro em 2025</span><span class="sm">Serasa Experian · serasaexperian.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://forbes.com.br/forbes-agro/2026/03/pedidos-de-recuperacao-judicial-no-agronegocio-saltam-564-em-2025/" target="_blank" rel="noopener noreferrer"><span class="sn">Pedidos de recuperação judicial no agro sobem 56,4%</span><span class="sm">Forbes/Reuters · forbes.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.agrolink.com.br/noticias/por-que-as-recuperacoes-judiciais-dispararam-no-agro-_517265.html" target="_blank" rel="noopener noreferrer"><span class="sn">Por que as recuperações judiciais dispararam no agro</span><span class="sm">Agrolink · agrolink.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li></ul></div><div class="card rv" style="background:#fff"><h3 style="margin-bottom:6px">Tecnologia e comportamento do produtor</h3><ul class="clean src"><li><a href="https://revistacultivar.com.br/noticias/pesquisa-inedita-revela-comportamento-do-produtor-rural-84-1-acessam-tecnologias-digitais" target="_blank" rel="noopener noreferrer"><span class="sn">Pesquisa Embrapa, Sebrae e Inpe sobre tecnologia digital (2020)</span><span class="sm">Revista Cultivar · revistacultivar.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://revistapesquisa.fapesp.br/o-campo-digitalizado/" target="_blank" rel="noopener noreferrer"><span class="sn">O campo digitalizado (2020)</span><span class="sm">Revista Pesquisa FAPESP · revistapesquisa.fapesp.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://forbes.com.br/forbes-agro/2026/03/agtechs-chegam-a-2-075-no-brasil-e-ampliam-atuacao-fora-do-eixo-tradicional/" target="_blank" rel="noopener noreferrer"><span class="sn">Radar Agtech 2025: 2.075 agtechs no Brasil</span><span class="sm">Forbes · forbes.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.pwc.com.br/pt/consultoria/agtech-innovation/agtech-innovation-news/materias/2026/Radar-Agtech-Brasil-Inteligencia-artificial-usada-por-agtechs-no-pais.html" target="_blank" rel="noopener noreferrer"><span class="sn">Radar Agtech: inteligência artificial nas agtechs</span><span class="sm">PwC · pwc.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.mckinsey.com/featured-insights/destaques/global-farmer-insights-2026/pt" target="_blank" rel="noopener noreferrer"><span class="sn">Global Farmer Insights 2026</span><span class="sm">McKinsey · mckinsey.com</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://agfeed.com.br/economia/mais-seletivos-com-gastos-produtores-rurais-adotam-ia-com-rapidez-aponta-estudo-da-mckinsey" target="_blank" rel="noopener noreferrer"><span class="sn">Produtores mais seletivos com gastos (McKinsey)</span><span class="sm">AgFeed · agfeed.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://revistacultivar.com.br/noticias/mudancas-climaticas-preocupam-86-dos-produtores-diz-abmra" target="_blank" rel="noopener noreferrer"><span class="sn">ABMRA: mudanças climáticas preocupam 86% dos produtores</span><span class="sm">Revista Cultivar · revistacultivar.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://revistacultivar.com.br/noticias/agro-65-dos-produtores-temem-rejeicao-no-ambiente-urbano" target="_blank" rel="noopener noreferrer"><span class="sn">ABMRA: 65% dos produtores temem rejeição urbana</span><span class="sm">Revista Cultivar · revistacultivar.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li></ul></div><div class="card rv" style="background:#fff"><h3 style="margin-bottom:6px">Sucessão</h3><ul class="clean src"><li><a href="https://www.novacana.com/noticias/sucessores-do-agro-sao-mais-conservadores-que-atuais-gestores-diz-estudo" target="_blank" rel="noopener noreferrer"><span class="sn">Estudo WMcCANN Agro sobre sucessores</span><span class="sm">NovaCana · novacana.com</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.canalrural.com.br/agricultura/agronegocio/no-brasil-31-dos-empreendimentos-rurais-tem-programas-de-sucessao/" target="_blank" rel="noopener noreferrer"><span class="sn">IBGC/KPMG: 31% dos empreendimentos rurais têm programas de sucessão (2022)</span><span class="sm">Canal Rural · canalrural.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li></ul></div><div class="card rv" style="background:#fff"><h3 style="margin-bottom:6px">Perfil do produtor e Mato Grosso do Sul</h3><ul class="clean src"><li><a href="https://agenciabrasil.ebc.com.br/geral/noticia/2019-10/campo-esta-mais-feminino-e-mais-velho" target="_blank" rel="noopener noreferrer"><span class="sn">Censo Agro 2017: campo mais feminino e mais velho</span><span class="sm">Agência Brasil · agenciabrasil.ebc.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://revistacultivar.com.br/noticias/censo-agropecuario-mostra-radiografia-do-campo" target="_blank" rel="noopener noreferrer"><span class="sn">Censo Agropecuário: radiografia do campo</span><span class="sm">Revista Cultivar · revistacultivar.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://correiodoestado.com.br/cidades/ms-e-o-5o-estado-com-maior-numero-de-indigenas-produtores-diz-ibge/408626/" target="_blank" rel="noopener noreferrer"><span class="sn">Censo Agro 2017 em MS</span><span class="sm">Correio do Estado · correiodoestado.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://acritica.net/agro/maracaju-lidera-soja-producao-agricola-ms-2025/" target="_blank" rel="noopener noreferrer"><span class="sn">Maracaju lidera a soja em MS (IBGE PAM 2025)</span><span class="sm">A Crítica · acritica.net</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://revistacultivar.com.br/noticias/ms-safra-2025-26-colheita-da-soja-e-concluida" target="_blank" rel="noopener noreferrer"><span class="sn">Safra de soja 2025/26 em MS (Aprosoja/MS)</span><span class="sm">Revista Cultivar · revistacultivar.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.revistacultivar.com.br/noticias/produtores-de-ms-se-dedicam-ao-cultivo-de-soja" target="_blank" rel="noopener noreferrer"><span class="sn">Produtores de MS e a soja (Aprosoja/MS, 2012)</span><span class="sm">Revista Cultivar · revistacultivar.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li></ul></div><div class="card rv" style="background:#fff"><h3 style="margin-bottom:6px">Paraguai</h3><ul class="clean src"><li><a href="https://www.lanacion.com.py/negocios/2026/04/01/agricultura-fue-motor-del-crecimiento-del-pib-en-2025/" target="_blank" rel="noopener noreferrer"><span class="sn">Agricultura no PIB do Paraguai em 2025</span><span class="sm">La Nación · lanacion.com.py</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.ultimahora.com/agronegocios-dejan-usd-3-300-millones-y-el-pais-se-consolida-como-proveedor" target="_blank" rel="noopener noreferrer"><span class="sn">Agronegócios no Paraguai</span><span class="sm">Última Hora · ultimahora.com</span><span class="ar" aria-hidden="true">↗</span></a></li></ul></div><div class="card rv" style="background:#fff"><h3 style="margin-bottom:6px">Concorrentes</h3><ul class="clean src"><li><a href="https://www.celeres.com.br/" target="_blank" rel="noopener noreferrer"><span class="sn">Céleres: site oficial</span><span class="sm">celeres.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.safrasecifras.com.br/" target="_blank" rel="noopener noreferrer"><span class="sn">Safras &amp; Cifras: site oficial</span><span class="sm">safrasecifras.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.inttegra.com/" target="_blank" rel="noopener noreferrer"><span class="sn">Inttegra: site oficial</span><span class="sm">inttegra.com</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://terradesenvolvimento.com.br/" target="_blank" rel="noopener noreferrer"><span class="sn">Terra Desenvolvimento: site oficial</span><span class="sm">terradesenvolvimento.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://agfeed.com.br/negocios/celeres-incorpora-arkera-com-foco-em-ia-para-acelerar-analises-do-agro" target="_blank" rel="noopener noreferrer"><span class="sn">Céleres incorpora a Arkéra, com foco em IA</span><span class="sm">AgFeed · agfeed.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.jornaldocomercio.com/economia/2018/08/644999-safras--cifras-apoia-produtores-na-sucessao.html" target="_blank" rel="noopener noreferrer"><span class="sn">Safras &amp; Cifras apoia produtores na sucessão</span><span class="sm">Jornal do Comércio · jornaldocomercio.com</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.diariodigital.com.br/economia/encontro-de-gestores-traz-foco-em-pessoas-tecnologia-e-resultado-na-pecuaria" target="_blank" rel="noopener noreferrer"><span class="sn">Encontro de Gestores da Terra Desenvolvimento</span><span class="sm">Diário Digital · diariodigital.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li><li><a href="https://www.canalrural.com.br/tag/antonio-chaker/" target="_blank" rel="noopener noreferrer"><span class="sn">Antonio Chaker, Inttegra</span><span class="sm">Canal Rural · canalrural.com.br</span><span class="ar" aria-hidden="true">↗</span></a></li></ul></div></div>
+    <div class="card rv" style="margin-top:16px;background:#fff"><h3>Materiais do projeto</h3><p class="mute" style="margin-top:8px">Entrevista com a Jordana (07.10.2026) · exercícios Canvas, Análise de contexto, O mapa, Mapa de empatia, Equação de valor, Diferenciais, Sistema de crenças, Propósito e Arquétipo · Workshop de Segmentos de Mercado (17.11.2026) · áudio "História da Jordana". Materiais internos, sem link público.</p></div>
+  </div></div>
+  <div class="band"><div class="wrap"><div class="next" style="border:0;padding-top:0"><span class="mute">Voltar ao início</span><a href="#inicio">Início <span>↺</span></a></div></div></div>
+</section>
+</main>
+
+<footer><div class="wrap"><span><img src="img/pavio-branding.png" alt="">Pavio · Estratégia de marca</span><span>Jordana Kur Nazareth · Dezembro de 2026</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const pages=['inicio','negocio','audiencia','valor','historia','fontes'];
+let io;
+function show(){
+  const h=(location.hash||'#inicio').slice(1);
+  const p=pages.includes(h)?h:'inicio';
+  for(const k of pages)$('#p-'+k).classList.toggle('on',k===p);
+  for(const a of document.querySelectorAll('nav a')){if(a.getAttribute('href')==='#'+p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+  window.scrollTo(0,0);
+  observe();
+}
+function observe(){
+  if(io)io.disconnect();
+  io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');for(const b of e.target.querySelectorAll('.t[data-w]'))b.style.width=b.dataset.w+'%';io.unobserve(e.target)}},{threshold:.12});
+  for(const el of document.querySelectorAll('.page.on .rv:not(.in)'))io.observe(el);
+}
+addEventListener('hashchange',show);
+
+/* jornada */
+const phases=[
+ ['Contato',[['Fontes','Indicação e relacionamento hoje. A marca abre novas fontes: conteúdo, WhatsApp e rede de parceiros.'],['WhatsApp','Ligação ou mensagem: o primeiro sinal de interesse.'],['Primeiro atendimento','Entender tudo: a história da fazenda antes do problema.'],['Validação','Perguntas pontuais para confirmar o cenário.']]],
+ ['Venda',[['Prévia da resolução','Mostrar o que pode ser feito, com clareza e sem promessa vazia.'],['Pergunta conclusiva','Onde ele quer chegar? Qual é o objetivo?'],['Venda fechada','O cliente percebe que ela sabe e resolve.'],['Orçamento','Explicar valores e o processo de trabalho.'],['Contrato por safra','Segurança para o cliente: acompanhamento da safra inteira.'],['Negociação','Formas e meios de pagamento adequados ao caixa do produtor.']]],
+ ['Implantação',[['Contrato assinado','Acesso imediato, sem fila.'],['Busca dos dados','Levantamento geral da operação.'],['Documentação','Ponte documental e retrato do cenário atual.'],['Planejamento','Problemas mapeados e resoluções definidas.']]],
+ ['Acompanhamento',[['Acesso ao sistema','Domínio exclusivo para o cliente.'],['Personalização','Funcionalidades, treinamento e inclusão de dados.'],['Relatórios','Acompanhamento diário que apoia cada decisão.'],['Decisões','Tomadas junto com o cliente, em ciclo com os relatórios.']]],
+ ['Final feliz',[['Supraentrega','Supera a expectativa, sem gerar novas despesas. Aconselhamento além do previsto. O cliente sai como promotor: conta com ela e indica.']]]
+];
+let n=0;const flat=[];
+$('#phases').innerHTML=phases.map(([ph,st])=>`<div class="phase"><h4>${ph}</h4>${st.map(s=>{n++;flat.push(s);return `<button class="step" data-i="${n-1}" aria-pressed="false"><b>${n}</b><span>${s[0]}</span></button>`}).join('')}</div>`).join('');
+function step(i){for(const b of document.querySelectorAll('.step'))b.setAttribute('aria-pressed',b.dataset.i==i);$('#stepd').innerHTML=`<div class="dn">${+i+1}</div><div><h3>${flat[i][0]}</h3><p style="margin-top:6px">${flat[i][1]}</p></div>`}
+$('#phases').addEventListener('click',e=>{const b=e.target.closest('.step');if(b)step(b.dataset.i)});
+step(0);
+
+/* objetivos */
+const objs=[['Clareza de posicionamento','Ser vista como consultora conselheira, maior do que um acervo de sistemas.','Cliente novo descreve a Jordana como consultora'],['Delimitar o que atende','Dizer quando não atende, sem inventar.','Oferta escrita com escopo e fora de escopo'],['Demanda fora da rede','Atender quem ainda não a conhece, em MS, MT e Paraguai.','Contatos novos por mês fora da indicação'],['Personalidade em comunicação','Clara, sem promessa vazia, mostrando que o agro não é só glamour.','Linha editorial e frequência mantida'],['Investimento, não despesa','Ser um degrau: entra, resolve e é indicada.','Taxa de indicação por cliente'],['Meta financeira','De R$ 5 a 10 mil para R$ 20 mil por mês.','Receita mensal recorrente']];
+$('#objs').innerHTML=objs.map(o=>`<div class="card rv"><h3>${o[0]}</h3><p class="mute">${o[1]}</p><p style="margin-top:14px;font-size:15px">Indicador: ${o[2]}</p></div>`).join('');
+
+/* flip cards */
+function flips(el,arr){el.innerHTML=arr.map((a,i)=>`<button class="flip rv" aria-pressed="false"><div class="in2"><div class="fc"><span class="n">${a[3]||i+1}</span><h3>${a[0]}</h3><p class="mute" style="font-size:15px">${a[1]}</p><span class="hint">Toque para virar</span></div><div class="fc back"><p>${a[2]}</p><span class="hint">Toque para voltar</span></div></div></button>`).join('');el.addEventListener('click',e=>{const b=e.target.closest('.flip');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')})}
+flips($('#attn'),[
+ ['A demanda depende de indicação','Os canais de hoje são relacionamento e indicação.','A marca precisa criar fontes de demanda que não dependam da rede atual.'],
+ ['O mercado desconfia de gurus','"Muito guru de tudo"; valoriza experiência e é muito emocional.','Autoridade pela trajetória e por casos reais do campo, não por performance de redes.'],
+ ['O cliente está sem caixa','Recorde de recuperações judiciais e 8,2% com atraso acima de 180 dias.','Falar de perda evitada e decisão no momento certo, com números, e não de "investir em gestão".'],
+ ['A safra dita a venda','Contrato mínimo de uma safra; decisões em custeio, plantio, colheita e renegociação.','Captação e conteúdo seguem o calendário agrícola, chegando antes de cada janela de decisão.'],
+ ['O sucessor é mais fechado','90% dos herdeiros defendem gestão só familiar.','A mensagem para a nova geração fala de legado e controle, nunca de terceirizar a gestão.'],
+ ['Capacidade de uma pessoa','Cada cliente ocupa uma safra inteira, em 19 etapas personalizadas.','A comunicação gera demanda na medida da capacidade: 4 a 8 contratos simultâneos.'],
+ ['Território amplo','MS, MT, estados vizinhos e Paraguai.','Concentrar presença onde a entrega é viável, começando pelo sul de MS.']
+]);
+flips($('#beliefs'),[
+ ['Sinceridade e integridade','Contra a mentira.','Verdade antes de tudo: número escondido não tem diagnóstico.'],
+ ['Proteção do patrimônio','Contra a inércia de esperar a crise passar.','Ninguém deveria perder o que construiu por decidir no escuro.'],
+ ['Parceria e relacionamento','Contra o desinteresse e a falta de vontade.','Parceira, e não despesa: se não deixo retorno, não faz sentido estar ali.'],
+ ['Movimento','Contra ficar parado.','Parar não protege ninguém. Um passo de cada vez, mas um passo.'],
+ ['Empatia','Contra a falta de respeito.','Primeiro a história da pessoa, depois o problema.'],
+ ['O agro real','Contra o estereótipo.','O agro é maior do que o estereótipo vendido na internet.']
+]);
+
+/* persona tabs */
+const pt={Necessidades:['Saber onde está perdendo dinheiro e "fechar a torneira"','Dados organizados e relatórios confiáveis','Renegociar dívidas antes que virem problema','Produzir mais com os recursos que já tem','Preparar a transição da gestão para o filho'],Medos:['Não chover e perder a lavoura','Não conseguir pagar os credores','Ver a família atingida pelas dívidas','Ter a reputação destruída na região','Pagar por algo que vira "mais uma despesa"'],Desejos:['Deixar patrimônio e legado para filhos e netos','Tranquilidade e saúde para aproveitar a família','Que os filhos não briguem pela herança','A recompensa de uma safra bem feita'],Objetivos:['Atravessar a crise com as contas em dia','Fechar a safra com rentabilidade','Organizar números e processos','Fazer a sucessão sem perder o controle']};
+$('#ptabs').innerHTML=Object.keys(pt).map((k,i)=>`<button class="tab" role="tab" aria-selected="${i==0}" data-k="${k}">${k}</button>`).join('');
+function ptab(k){for(const b of document.querySelectorAll('#ptabs .tab'))b.setAttribute('aria-selected',b.dataset.k===k);$('#plist').innerHTML=pt[k].map(x=>`<li>${x}</li>`).join('')}
+$('#ptabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)ptab(b.dataset.k)});ptab('Necessidades');
+
+/* quiz */
+const qz=[['Véspera do custeio ou da renegociação com o banco','Chegar antes da janela de decisão','Diagnóstico rápido do caixa e plano para a conversa com o banco. Conteúdo do calendário agrícola leva a mensagem antes do prazo.'],['Uma safra frustrada','Encarar a realidade sem vergonha','A Jordana pergunta a história antes do problema e mostra quanto está perdendo, onde e o que fazer amanhã.'],['O filho entrando na gestão','Legado e controle','Organizar números e processos para a transição, com o pai no comando. Nada de "terceirizar a gestão".'],['Um novo negócio ou oportunidade','Decidir com segurança','Leitura do momento e dos números para avaliar a oportunidade antes de assumir risco.']];
+$('#quiz').innerHTML=qz.map((q,i)=>`<button class="opt" aria-pressed="false" data-i="${i}">${q[0]}</button>`).join('');
+$('#quiz').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;for(const o of document.querySelectorAll('.opt'))o.setAttribute('aria-pressed',o===b);const q=qz[b.dataset.i];$('#quizr').innerHTML=`<div class="card ink"><p class="kicker" style="color:#a1a1a6">${q[1]}</p><p style="font-size:clamp(19px,2vw,23px);line-height:1.35">${q[2]}</p><p style="margin-top:14px;color:#a1a1a6">Próximo passo: "me conte a história da sua fazenda".</p></div>`});
+
+/* calculadora */
+const fmt=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+function calc(){const ha=+$('#ha').value,cu=+$('#cu').value,pc=+$('#pc').value;$('#oha').textContent=ha.toLocaleString('pt-BR')+' ha';$('#ocu').textContent=fmt(cu);$('#opc').textContent=pc.toLocaleString('pt-BR')+'%';const l=ha*cu*pc/100;$('#loss').textContent=fmt(l);const a=Math.round(l/10000),b=Math.round(l/5000);$('#months').textContent=a===b?a+' meses':a+' a '+b+' meses'}
+for(const id of ['#ha','#cu','#pc'])$(id).addEventListener('input',calc);calc();
+
+/* mapa da marca */
+const PL=[
+{k:'Terra',x:22,y:30,n:'Terra Desenvolvimento',logo:'img/logos/terra.png',quad:'Empresa que faz crescer',info:'Brasil, Paraguai e Bolívia, com unidade em Campo Grande (MS). Desde 1997, cerca de 400 fazendas assessoradas por ano.',
+ pos:[['Território','Gestão profissional de fazendas, com foco em produtividade'],['Promessa central','"Gestão profissional para fazendas com foco em produtividade, eficiência e melhores resultados"'],['Fala com','Proprietários e gestores, sobretudo da pecuária']],
+ verb:[['Personalidade e tom','Gerencial e prudente: conselho curto de gestor para gestor, calmo, sem urgência. Nas campanhas, imperativo e grandioso'],['Temas','Gestão, planejamento, controle, produtividade, expansão, reforma tributária, formação de gestores'],['Assinaturas','"Gestão para fazendas" · "O futuro está plantado e para expandir, tem que saber gerir" · "Razão para produzir, emoção para transformar"']],
+ words:['gestão','saber gerir','planejamento','eficiência','desempenho','resultado'],
+ cols:[['#1C2943','Azul-marinho'],['#FFFFFF','Branco'],['#61B971','Verde (pontual)']],
+ vis:[['Logo','Globo de linhas cruzadas e "TERRA" em caixa alta larga. Lembra banco ou multinacional'],['Tipografia','Sem serifa geométrica larga e pesada nas campanhas; tarja sobre a palavra-chave'],['Fotos e rosto','Banco de imagem e campanha. Nenhuma pessoa com nome'],['Instagram','19,1 mil seguidores. Frase curta de conselho com palavra em tarja']],
+ lj:'A concorrente mais próxima no território. Trata a crise como um item do cardápio e fala com quem quer expandir. A Jordana fala com quem já está no aperto, com nome e rosto.'},
+{k:'Céleres',x:38,y:40,n:'Céleres',logo:'img/logos/celeres.png',quad:'Empresa que faz crescer, perto do centro',info:'Uberlândia (MG), atuação nacional, desde 2002. Uma das maiores consultorias do agro.',
+ pos:[['Território','Inteligência de mercado e estratégia setorial, agora com dados e IA'],['Promessa central','"Transformamos informação em conhecimento"'],['Fala com','Empresas e investidores, quase nunca o produtor']],
+ verb:[['Personalidade e tom','Corporativo, técnico, analítico'],['Temas','Mercado, safra, cadeia, IA'],['Assinaturas','"Transformando informação em conhecimento" · "Consultoria estratégica no agronegócio"']],
+ words:['informação','conhecimento','mercado','cadeia'],
+ cols:[['#000048','Azul-marinho'],['#09104E','Marinho (Instagram)'],['#608840','Verde'],['#819E74','Verde translúcido'],['#A7AA71','Oliva'],['#E7E9ED','Cinza claro']],
+ vis:[['Logo','"Céleres" sem serifa pesada em degradê do marinho ao verde-limão, folha de listras diagonais'],['Tipografia','Sem serifa geométrica pesada; menu em caixa alta espaçada'],['Fotos e rosto','Paisagem e dado, não pessoas. O fundador aparece como comentarista de TV'],['Instagram','905 seguidores. Cards marinho com pergunta de mercado e palavra-chave em verde-limão']],
+ lj:'Fala da conta do Brasil. A Jordana fala da conta da sua fazenda, em primeira pessoa. Sair do par marinho e verde ajuda a marca a parecer de pessoa e não de instituição.'},
+{k:'Safras & Cifras',x:24,y:72,n:'Safras & Cifras',logo:'img/logos/safras.png',quad:'Empresa que protege',info:'Pelotas (RS), com filiais em PR, MT, GO e SP e atuação no Paraguai. Desde 1990, mais de 300 profissionais e 4.500 famílias.',
+ pos:[['Território','Continuidade da empresa rural familiar: sucessão e governança'],['Promessa central','"O sucesso da sua empresa rural é o nosso objetivo"'],['Fala com','Famílias proprietárias de médio e grande porte']],
+ verb:[['Personalidade e tom','Institucional e acolhedor, centrado em família e confiança'],['Temas','Sucessão, holding, regime de casamento, IR, profissionalização da família'],['Assinaturas','"Cada família é única" · "Trabalhando por um agro que produz" · série "Sou o Agro que Produz"']],
+ words:['empresa rural','família','continuidade','sucessão','governança'],
+ cols:[['#3B7B5D','Verde'],['#EAB14B','Amarelo-ouro'],['#29609E','Azul de apoio']],
+ vis:[['Logo','Dois grãos, verde e ouro, cortados por traço branco. Nome em serifa, caixa alta'],['Tipografia','Poppins ou similar no texto; serifa só no logo'],['Fotos e rosto','Drone, pôr do sol e banco de imagem. Consultores com nome que mudam a cada post'],['Instagram','42,9 mil seguidores. Títulos branco e amarelo sobre verde-escuro; séries com nome próprio']],
+ lj:'Fala da crise como risco ao patrimônio e à próxima geração. A Jordana fala da crise desta safra, de dentro dela, sempre a mesma pessoa. Fugir do pôr do sol reforça que o agro não é só glamour.'},
+{k:'Inttegra',x:60,y:24,n:'Inttegra',logo:'img/logos/inttegra.png',quad:'Pessoa que faz crescer',info:'Maringá (PR), atuação nacional. Instituto de 2015; método usado por mais de 700 empresas e 6.000 alunos.',
+ pos:[['Território','Gestão da pecuária por dados, métricas e comparação entre fazendas'],['Promessa central','"Gestão agropecuária para tomar decisões com base em dados"'],['Fala com','Pecuaristas que já medem resultados']],
+ verb:[['Personalidade e tom','Didático, confiante e próximo, com "você". Personificado no fundador'],['Temas','Indicadores, benchmarking, rentabilidade, IA, cria regenerativa'],['Assinaturas','"Transformar dados em decisões" · "Quem se compara, evolui" · "Descomplicando a gestão na pecuária"']],
+ words:['dados','decisão','método','resultado mensurável'],
+ cols:[['#94BC45','Verde-limão'],['#8AB554','Verde'],['#559C6A','Verde-escuro'],['#141414','Grafite']],
+ vis:[['Logo','Losango verde em degradê com seta para baixo; "Inttegra" preto, pesado. Parece ícone de app'],['Tipografia','Sem serifa geométrica muito pesada; primeira linha em verde'],['Fotos e rosto','O CEO em quase todo o feed; fotos com cara de banco de imagem'],['Instagram','60,9 mil seguidores. Promoções, lives, cortes de podcast com legenda amarela']],
+ lj:'A referência de formato: rosto forte, cortes de podcast, escrita pela dor. Mas promete dobrar o lucro. A Jordana promete perder menos, sem "2x", sem desconto e sem visual neon.'},
+{k:'Jordana',x:76,y:76,n:'Jordana Kur Nazareth',jo:1,quad:'Pessoa ao lado na crise',info:'Campo Grande (MS). Uma pessoa, sempre a mesma, ao lado do produtor durante a safra inteira.',
+ pos:[['Território','Clareza para decidir sob pressão e perder menos dinheiro'],['Promessa central','Clareza que supera a crise lado a lado'],['Fala com','Produtor em aperto ou em virada e profissionais da cadeia']],
+ verb:[['Personalidade e tom','Franca, prática e próxima. Primeira pessoa, frases curtas, perguntas diretas'],['Temas','Perda evitada, decisão no momento certo, casos reais do campo, a verdade sobre a crise'],['Assinatura','"Qual é o seu próximo passo?"']],
+ words:['clareza','próximo passo','perder menos','lado a lado','verdade'],
+ cols:[],
+ vis:[['Direção','Fugir do marinho com verde e do verde com ouro, que são os códigos do setor'],['Fotos e rosto','Foto real, calor e a própria Jordana em cena'],['Evitar','Pôr do sol, banco de imagem e visual neon de tecnologia']],
+ lj:'Nenhum concorrente está neste quadrante. Cada mensagem marca os dois eixos ao mesmo tempo: sempre a Jordana, sempre perder menos.'}];
+$('#pmap').insertAdjacentHTML('beforeend',PL.map((d,i)=>`<button class="dot${d.jo?' jo':''}" style="left:${d.x}%;top:${d.y}%" data-i="${i}" aria-pressed="false">${d.k}</button>`).join(''));
+const kv=a=>`<dl class="kv2">${a.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl>`;
+function dot(i){
+ for(const b of document.querySelectorAll('.dot'))b.setAttribute('aria-pressed',b.dataset.i==i);
+ const d=PL[i];
+ const sw=d.cols.length?`<div class="sw">${d.cols.map(c=>`<div><i style="background:${c[0]}"></i><span>${c[0]}<br>${c[1]}</span></div>`).join('')}</div>`:`<p class="mute" style="margin-top:12px;font-size:15px">Paleta própria a definir na identidade visual, fora dos códigos dos concorrentes.</p>`;
+ $('#pinfo').innerHTML=(d.jo?`<p class="kicker">Proposta</p>`:`<div class="plogo"><img src="${d.logo}" alt="Logo ${d.n}"></div>`)+`<h3 style="font-size:28px;margin-top:16px">${d.n}</h3><p class="mute" style="font-size:15px;margin-top:4px">${d.quad}</p><p style="margin-top:12px;font-size:16px">${d.info}</p><p class="kicker" style="margin:18px 0 0">Cores predominantes</p>${sw}`;
+ $('#pdet').innerHTML=`<div class="pcols"><div class="card" style="background:#fff"><h3>Posicionamento</h3>${kv(d.pos)}</div><div class="card" style="background:#fff"><h3>Identidade verbal</h3>${kv(d.verb)}<dl class="kv2"><dt>Palavras-chave</dt></dl><div class="pchips">${d.words.map(w=>`<span class="tag" style="background:var(--soft);border:0">${w}</span>`).join('')}</div></div><div class="card" style="background:#fff"><h3>Identidade visual</h3>${kv(d.vis)}</div></div><div class="card ink" style="margin-top:16px"><p class="kicker" style="color:#a1a1a6">${d.jo?'Onde a Jordana entra':'Leitura para a Jordana'}</p><p class="quote">${d.lj}</p></div>`;
+}
+$('#pmap').addEventListener('click',e=>{const b=e.target.closest('.dot');if(b)dot(+b.dataset.i)});dot(0);
+
+/* brechas */
+const gp=[['Líder','f','f','o','h','o'],['Tamanho','h','f','h','h','o'],['Especialização','f','f','f','f','o'],['Simplicidade','o','o','f','o','o'],['Autenticidade','h','h','h','o','f'],['Personalização','h','h','o','h','f'],['Comunidade','o','h','f','f','o'],['Inovação e digital','f','o','f','o','o'],['Oposto','o','o','o','o','f'],['Origem','o','h','o','f','o']];
+const hd=['Brecha','Céleres','Safras & Cifras','Inttegra','Terra','Jordana'];
+$('#gaps').innerHTML=`<thead><tr>${hd.map(h=>`<th${h!=='Brecha'?' style="text-align:center"':''}>${h}</th>`).join('')}</tr></thead><tbody>${gp.map(r=>`<tr${r[5]==='f'?' style="font-weight:500"':''}><td>${r[0]}</td>${r.slice(1).map((m,j)=>`<td class="c"${j==4&&m==='f'?' style="background:var(--ink)"':''}><span class="mk ${m}"${j==4&&m==='f'?' style="border-color:#fff;background:#fff"':''}></span></td>`).join('')}</tr>`).join('')}</tbody>`;
+
+/* jornada do herói */
+const hs=[['Mundo comum','Toca a fazenda no feeling. As safras boas escondem os buracos.','Ainda não aparece.'],['Chamado','A safra vira: custo sobe, preço cai, crédito aperta. A conta não fecha.','O conteúdo dela é o primeiro sinal: "quanto sua fazenda está perdendo?"'],['Recusa','"Consultoria é para fazenda grande", "é mais uma despesa". Rola a dívida sozinho.','Quebra a objeção mostrando que é degrau, e não despesa.'],['Encontro com a mentora','Conhece a Jordana por indicação.','Pergunta a história dele antes do problema. "Eu já estive aí."'],['Travessia','Abre todos os números e aceita ajuda.','Faz o diagnóstico e fecha o acompanhamento de uma safra.'],['Testes e aliados','Organiza dados, separa família e fazenda, encara banco e fornecedor.','Monta o sistema sob medida e prepara as conversas difíceis.'],['Aproximação','O diagnóstico mostra o tamanho real do buraco.','Fala a verdade, sem promessa vazia.'],['Provação','Precisa decidir sob pressão e quase desiste.','Segura o plano e mostra as opções com números.'],['Recompensa','Clareza: sabe quanto perde, onde e o que fazer amanhã.','Entrega o plano da safra.'],['Caminho de volta','Executa o plano ao longo da safra.','Acompanha de perto e ajusta rápido.'],['Ressurreição','Fecha a safra perdendo menos, com a fazenda de pé.','Mede e mostra o resultado.'],['Retorno com o elixir','Decide com números, tem tempo e tranquilidade, indica a Jordana.','Sai, como um degrau, e fica disponível para o próximo passo.']];
+const ring=$('#ring');
+ring.insertAdjacentHTML('beforeend',hs.map((h,i)=>{const a=(i/12)*2*Math.PI-Math.PI/2,x=50+41*Math.cos(a),y=50+41*Math.sin(a);return `<button class="node${i==4?' turn':''}" style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%" data-i="${i}" aria-pressed="false" aria-label="${i+1}. ${h[0]}">${i+1}</button>`}).join(''));
+let hi=0;
+function hero(i){hi=(i+12)%12;for(const b of ring.querySelectorAll('.node'))b.setAttribute('aria-pressed',b.dataset.i==hi);const h=hs[hi];$('#hjd').innerHTML=`<p class="kicker">Passo ${hi+1} de 12${hi==4?' · ponto de virada':''}</p><div class="big">${h[0]}</div><dl><dt>O que acontece com o Pedro</dt><dd>${h[1]}</dd><dt>O papel da Jordana</dt><dd>${h[2]}</dd></dl><div class="navs"><button class="btn ghost" data-d="-1" aria-label="Passo anterior">←</button><button class="btn" data-d="1">Próximo passo →</button></div>`}
+ring.addEventListener('click',e=>{const b=e.target.closest('.node');if(b)hero(+b.dataset.i)});
+$('#hjd').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b)hero(hi+ +b.dataset.d)});
+hero(0);
+
+/* universo */
+const un={1:['Essência','Clareza que supera a crise lado a lado','A Jordana transforma a confusão do aperto em um próximo passo claro e atravessa a crise ao lado do produtor até ele dar esse passo.',[]],2:['Identidade','O que nenhum concorrente ocupa','Sai das brechas Autenticidade, Personalização e Oposto.',['Viveu a crise por dentro','Sempre a mesma pessoa','Promessa de perder menos','Gestão, sistema e conselho juntos','Verdade sem promessa vazia','Uma safra inteira ao lado']],3:['Identidade estendida','O que o mercado percebe primeiro','Atributos verdadeiros, mas que outros também podem ter. Abrem a conversa; a identidade fecha a escolha.',['Mulher no agro','Consultora de gestão','Organizada e prática','Resposta rápida','Sistemas sob medida','Direta e firme','MS e Paraguai','Vem por indicação']]};
+function orb(k){for(const b of document.querySelectorAll('#orb button'))b.setAttribute('aria-pressed',b.dataset.k==k);const u=un[k];$('#orbd').innerHTML=`<p class="kicker">${u[0]}</p><h3 style="font-size:28px">${u[1]}</h3><p class="mute" style="margin-top:10px">${u[2]}</p>${u[3].length?`<div style="margin-top:14px">${u[3].map(t=>`<span class="tag" style="background:var(--soft)">${t}</span>`).join('')}</div>`:''}`}
+$('#orb').addEventListener('click',e=>{const b=e.target.closest('button');if(b)orb(b.dataset.k)});orb(1);
+
+show();
+}
+</script>
+</body>
+</html>
