@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identidade verbal · Jordana Kur Nazareth</title>
+<style>
+/* VOICE: calma, franca, de mesa de cozinha da fazenda; o texto da marca fala com o produtor.
+   IDEA: o caderno de marca da Jordana, continuação do site de estratégia (mesmo sistema).
+   PICTURE: a essência grande em bloco preto, e o mapa dos 10 pilares logo abaixo.
+   COLOUR and TYPE: branco, preto e cinza claro; Neue Montreal com Helvetica.
+   LAYOUT: bandas largas alternando branco e cinza, cartões em grade, navegação de pilares fixa. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0c);--ink:light-dark(#0b0b0c,#f5f5f7);--mute:light-dark(#6e6e73,#a1a1a6);--soft:light-dark(#f5f5f7,#1c1c1e);--card2:light-dark(#fff,#2a2a2d);--line:light-dark(#e3e3e6,#333336);--blk:light-dark(#0b0b0c,#f5f5f7);--onblk:light-dark(#fff,#0b0b0c);--blkmute:light-dark(#a1a1a6,#6e6e73);--r:22px;
+--f:"Neue Montreal","PP Neue Montreal","Helvetica Neue",Helvetica,Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;font-weight:500;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,84px);line-height:1.02;letter-spacing:-.035em}
+h2{font-size:clamp(30px,4.4vw,50px);line-height:1.05}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(48px,7vw,104px) 0}
+.band.soft{background:var(--soft)}
+.band.soft .card:not(.ink){background:var(--card2)}
+.mute{color:var(--mute)}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.42;max-width:60ch}
+.kicker{font-size:15px;color:var(--mute);margin-bottom:12px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.6) blur(18px);-webkit-backdrop-filter:saturate(1.6) blur(18px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:14px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;flex:none}
+.brand img{height:38px;width:auto;border-radius:6px}
+.brand span{font-size:14px;color:var(--mute)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 max(5vw,16px) 10px;max-width:1240px;margin:0 auto}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;padding:8px 13px;border-radius:99px;min-height:36px;display:flex;align-items:center;gap:6px}
+nav a b{font-weight:500;color:var(--mute)}
+nav a.on{background:var(--ink);color:var(--bg)}nav a.on b{color:inherit}
+nav a:hover:not(.on){background:var(--soft)}
+nav a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.g{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:980px){.g3,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.g2,.g3,.g5{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--soft);border-radius:var(--r);padding:clamp(20px,2.4vw,30px)}
+.card.ink{background:var(--blk);color:var(--onblk)}
+.card.ink .mute,.card.ink .kicker{color:var(--blkmute)}
+.card p+p,.card h3+p,.card p+ul,.card h3+ul{margin-top:10px}
+.secthead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(26px,4vw,46px)}
+.secthead p{color:var(--mute)}
+.sn{font-size:15px;color:var(--mute);margin-bottom:12px}
+@media(max-width:800px){.secthead{grid-template-columns:minmax(0,1fr)}}
+ul.l{margin:0;padding:0;list-style:none}
+ul.l li{padding:9px 0;border-top:1px solid var(--line)}
+ul.l li:first-child{border-top:0;padding-top:0}
+.card.ink ul.l li{border-color:color-mix(in srgb,var(--onblk) 18%,transparent)}
+.quote{font-size:clamp(24px,3.2vw,40px);line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+/* hero */
+.hero{padding:clamp(48px,8vw,110px) 0 clamp(36px,5vw,64px)}
+.hero .ess{margin-top:clamp(28px,4vw,48px);padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero .ess .quote{font-size:clamp(34px,5.6vw,72px);line-height:1.02}
+@media(max-width:800px){.hero .ess{grid-template-columns:minmax(0,1fr)}}
+.map{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:16px}
+.map a{display:block;text-decoration:none;color:var(--ink);background:var(--soft);border-radius:16px;padding:16px 16px 18px;min-height:96px}
+.map a span{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}
+.map a:hover{background:var(--line)}
+@media(max-width:900px){.map{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* manifesto */
+.manif{max-width:760px}
+.manif p{font-size:clamp(20px,2.1vw,25px);line-height:1.45;letter-spacing:-.01em}
+.manif p+p{margin-top:.9em}
+.manif .big{font-size:clamp(28px,3.6vw,42px);line-height:1.1;letter-spacing:-.025em}
+/* storytelling */
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:f}
+.ph{background:var(--card2);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px}
+.ph .t{font-size:14px;color:var(--mute)}
+.ph blockquote{margin:auto 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
+@media(max-width:1100px){.phases{grid-template-columns:repeat(2,minmax(0,1fr))}.ph:last-child{grid-column:1/-1}}
+@media(max-width:600px){.phases{grid-template-columns:minmax(0,1fr)}}
+/* taglines and copy */
+.tl{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.tl:first-child{border-top:0}
+.tl p{font-size:clamp(20px,2.2vw,27px);line-height:1.2;letter-spacing:-.015em}
+.tl small{display:block;font-size:14px;color:var(--mute);margin-top:4px;letter-spacing:0}
+.cp{flex:none;border:1px solid var(--line);background:transparent;color:var(--ink);font:14px var(--f);border-radius:99px;padding:0 14px;min-height:40px;cursor:pointer}
+.cp:hover{background:var(--soft)}
+.card.ink .cp{color:var(--onblk);border-color:color-mix(in srgb,var(--onblk) 30%,transparent)}
+.card.ink .cp:hover{background:color-mix(in srgb,var(--onblk) 12%,transparent)}
+/* lexical */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:15px}
+.band.soft .chips span{background:var(--soft)}
+.card.ink .chips span{background:transparent;border-color:color-mix(in srgb,var(--onblk) 25%,transparent)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:12px 10px;border-top:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:var(--mute);font-size:14px;border-top:0}
+td:first-child,th:first-child{padding-left:0}
+.strike{color:var(--mute);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--mute) 60%,transparent)}
+/* expressions */
+.exp{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.exp:first-of-type{border-top:0}
+.exp h3{font-size:19px}
+.exp ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.exp li{font-size:18px;line-height:1.4}
+.exp li::before{content:"“";color:var(--mute)}.exp li::after{content:"”";color:var(--mute)}
+@media(max-width:700px){.exp{grid-template-columns:minmax(0,1fr);gap:10px}}
+/* tom */
+.tone .ex{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:16px;line-height:1.45}
+.tone .ex::before{content:"Exemplo";display:block;font-size:13px;color:var(--mute);margin-bottom:4px}
+.dial{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.dial span{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+/* signatures */
+.sig{display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:280px}
+.sig .nm{font-size:clamp(28px,3vw,38px);line-height:1.02;letter-spacing:-.03em}
+.sig .ds{font-size:17px;margin-top:10px;padding-top:12px;border-top:1px solid currentColor;display:inline-block}
+.sig .use{font-size:15px}
+.note{font-size:15px;color:var(--mute);margin-top:18px;max-width:70ch}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer img{height:26px;vertical-align:middle;margin-right:10px;border-radius:4px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd"><a class="brand" href="#inicio"><img src="img/pavio-branding.png" alt="Pavio"><span>Identidade verbal · Jordana Kur Nazareth</span></a></div>
+  <nav id="nav" aria-label="Pilares">
+    <a href="#posicionamento"><b>1</b>Posicionamento</a><a href="#manifesto"><b>2</b>Manifesto</a><a href="#eixos"><b>3</b>Eixos narrativos</a><a href="#storytelling"><b>4</b>Storytelling</a><a href="#taglines"><b>5</b>Taglines</a><a href="#lexico"><b>6</b>Território lexical</a><a href="#expressoes"><b>7</b>Expressões</a><a href="#tom"><b>8</b>Tom e voz</a><a href="#temas"><b>9</b>O que a marca fala</a><a href="#assinatura"><b>10</b>Assinatura</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+  <p class="kicker">Jordana Kur Nazareth · Identidade verbal · Dezembro de 2026</p>
+  <h1>Como a Jordana fala com quem vive do campo.</h1>
+  <p class="lead mute" style="margin-top:18px">Dez pilares para que cada texto, post, conversa de WhatsApp e workshop soe do mesmo jeito: como alguém que senta à mesa, abre o caderno e fica até a safra fechar.</p>
+  <div class="card ink ess">
+    <div><p class="kicker">Essência</p><p class="quote">Clareza que supera a crise lado a lado.</p></div>
+    <p class="mute">Regra de ouro: todo texto da marca é escrito para o produtor ler. Nada de palavra de agência, de escritório ou de internet. Se ele não falaria assim na revenda, a marca também não fala.</p>
+  </div>
+  <div class="map">
+    <a href="#posicionamento"><span>1</span>Declaração de posicionamento</a><a href="#manifesto"><span>2</span>Manifesto</a><a href="#eixos"><span>3</span>Eixos narrativos</a><a href="#storytelling"><span>4</span>Storytelling</a><a href="#taglines"><span>5</span>Taglines</a><a href="#lexico"><span>6</span>Território lexical</a><a href="#expressoes"><span>7</span>Expressões de marca</a><a href="#tom"><span>8</span>Tom e voz</a><a href="#temas"><span>9</span>O que a marca fala</a><a href="#assinatura"><span>10</span>Assinatura verbal</a>
+  </div>
+</div></section>
+
+<!-- 1 -->
+<section class="band soft" id="posicionamento"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 1</p><h2>Declaração de posicionamento.</h2></div><p>O que ela é, para quem e contra o quê, dito do jeito que o produtor entende.</p></div>
+  <div class="card ink" style="padding:clamp(28px,4.4vw,56px)">
+    <p class="kicker">Declaração</p>
+    <p class="quote" style="font-size:clamp(22px,2.6vw,32px);line-height:1.25">Para o produtor e a família que tocam a fazenda num ano de aperto ou na passagem para a próxima geração, Jordana Kur Nazareth é a conselheira que entra na crise junto e mostra onde parar de perder dinheiro. Ela já esteve do seu lado da safra e sabe que uma crise não se supera com fórmula pronta. Organiza os números da sua fazenda, te ajuda a decidir o próximo passo e fica do seu lado a safra inteira, sem terceirizar o acompanhamento.</p>
+  </div>
+  <div class="g g2" style="margin-top:16px">
+    <div class="card"><p class="kicker">Promessa central</p><p class="quote" style="font-size:clamp(22px,2.4vw,30px)">Atravessar a crise acompanhado, com decisões que fazem você perder menos dinheiro a cada safra.</p></div>
+    <div class="card"><p class="kicker">Essência</p><p class="quote" style="font-size:clamp(22px,2.4vw,30px)">Clareza que supera a crise lado a lado.</p><p class="mute" style="margin-top:14px">Clareza é o que ela entrega. Crise é o momento em que ela entra. Lado a lado é como ela trabalha.</p></div>
+  </div>
+  <div class="g g3" style="margin-top:16px">
+    <div class="card"><h3>Para quem</h3><p class="mute">Produtores e famílias do campo em sucessão ou em aperto financeiro, sem caixa e pressionados a tomar decisões que custem menos.</p></div>
+    <div class="card"><h3>Contra o quê</h3><p class="mute">Decidir no escuro, sozinho, e acreditar em fórmula pronta ou em quem promete multiplicar resultado.</p></div>
+    <div class="card"><h3>Por que ela</h3><p class="mute">Viveu o campo por dentro, fala a língua da lavoura e viveu na pele a responsabilidade de várias safras.</p></div>
+  </div>
+</div></section>
+
+<!-- 2 -->
+<section class="band" id="manifesto"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 2</p><h2>Manifesto.</h2></div><p>Na voz da Jordana, para abrir o perfil, o site, a apresentação e o primeiro vídeo. Lido em voz alta, cabe em um minuto e meio.</p></div>
+  <div class="manif">
+    <p>Tem ano que a safra não fecha.</p>
+    <p>O diesel sobe, o adubo sobe, o preço cai. O gerente do banco demora pra atender, e a conta que sempre fechou no olho começa a não fechar.</p>
+    <p>Quem vive do campo sabe que não é falta de trabalho. Na verdade, trabalho nunca faltou. O que falta nessa hora é enxergar: saber para onde o dinheiro está indo, o que dá para cortar, o que pode esperar e qual é o próximo passo.</p>
+    <p>A internet gosta de mostrar outro agro: caminhonete nova, rodeios caros, status de fazendeiro, um estilo de vida desejado. Mas o campo de verdade também tem noite sem dormir, conversa difícil em casa e decisão que não pode errar.</p>
+    <p>Eu sou a Jordana e já estive do seu lado da safra. Sei o peso de abrir os números e sei o alívio de finalmente entender o que eles dizem.</p>
+    <p>Não prometo multiplicar nada de forma milagrosa. Chego para ouvir a história da sua fazenda, colocar ordem no que está espalhado e mostrar, com números e um olhar amplo, onde você está perdendo. Porque acredito que ninguém deveria perder o que levou uma vida para construir por decidir no escuro, e que o trabalho duro, feito com inteligência, pode devolver mais tranquilidade.</p>
+    <p class="big">Clareza que supera a crise, lado a lado.</p>
+  </div>
+</div></section>
+
+<!-- 3 -->
+<section class="band soft" id="eixos"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 3</p><h2>Eixos narrativos.</h2></div><p>Os cinco assuntos de onde sai todo conteúdo. Cada post precisa caber em um deles, e cada um puxa o produtor um passo mais perto da conversa.</p></div>
+  <div class="g g3" id="eixosg"></div>
+</div></section>
+
+<!-- 4 -->
+<section class="band" id="storytelling"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 4</p><h2>Storytelling.</h2></div><p>A mesma história contada em cinco capítulos, um para cada fase da relação com o produtor, seguindo a jornada do cliente: contato, venda, implantação, acompanhamento e final feliz.</p></div>
+  <div class="band soft" style="border-radius:var(--r);padding:clamp(14px,2vw,22px)"><div class="phases" id="phases"></div></div>
+  <p class="note">O herói da história é sempre o produtor. A Jordana é quem já fez a travessia e volta para caminhar junto.</p>
+</div></section>
+
+<!-- 5 -->
+<section class="band soft" id="taglines"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 5</p><h2>Taglines.</h2></div><p>Frases curtas que resumem a marca. Uma principal para assinar tudo e outras para campanha, workshop e conteúdo.</p></div>
+  <div class="card ink" style="margin-bottom:16px;padding:clamp(28px,4vw,48px)">
+    <p class="kicker">Principal (recomendada)</p>
+    <div class="tl" style="border:0;padding:0"><p class="quote" style="font-size:clamp(30px,4.6vw,58px)">A safra inteira, do seu lado.</p><button class="cp" data-c="A safra inteira, do seu lado.">Copiar</button></div>
+  </div>
+  <div class="g g2">
+    <div class="card" id="tl1"></div>
+    <div class="card" id="tl2"></div>
+  </div>
+</div></section>
+
+<!-- 6 -->
+<section class="band" id="lexico"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 6</p><h2>Território lexical.</h2></div><p>As palavras que constroem o universo da marca. Saem da lavoura, da mesa da família e da conta do mês, nunca do escritório.</p></div>
+  <div class="g g3" id="lexg"></div>
+  <div class="g g2" style="margin-top:16px">
+    <div class="card"><h3>Troque por</h3><p class="mute">Quando aparecer a palavra da esquerda, use a da direita.</p>
+      <table class="stack" style="margin-top:12px"><thead><tr><th>Evite</th><th>Use</th></tr></thead><tbody id="swap"></tbody></table>
+    </div>
+    <div class="card ink"><h3>Fora do vocabulário</h3><p class="mute">Palavras que soam como guru, como agência ou como ostentação.</p>
+      <div class="chips" id="avoid"></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 7 -->
+<section class="band soft" id="expressoes"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 7</p><h2>Expressões de marca.</h2></div><p>O que a Jordana diz em cada situação. Servem de base, não de roteiro: o jeito dela de falar vem antes.</p></div>
+  <div class="card ink" style="margin-bottom:16px"><p class="kicker">Frases que viram marca, de tanto repetir</p><div class="g g2" id="bord" style="gap:6px 28px"></div></div>
+  <div class="card" id="expl"></div>
+</div></section>
+
+<!-- 8 -->
+<section class="band" id="tom"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 8</p><h2>Tom e voz.</h2></div><p>Uma voz só, a dela. O tom muda conforme a hora, como muda a conversa entre o primeiro café e a notícia difícil.</p></div>
+  <div class="card ink" style="padding:clamp(28px,4vw,48px)">
+    <div class="g g2" style="gap:clamp(20px,4vw,48px);align-items:end">
+      <div><p class="kicker">Voz principal</p><p class="quote">Franca e próxima, de quem já esteve do mesmo lado da safra.</p></div>
+      <p class="mute">Fala em primeira pessoa e trata o produtor por você. Frases curtas, palavras do campo e número no lugar de adjetivo. Mostra o que estava escondido nos números sem fazer mistério nem drama. Não tenta parecer maior do que é: "não consigo ser duas pessoas".</p>
+    </div>
+  </div>
+  <div class="g g2 tone" id="tons" style="margin-top:16px"></div>
+  <div class="g g2" style="margin-top:16px">
+    <div class="card"><h3>Ela é</h3><ul class="l" style="margin-top:10px" id="is"></ul></div>
+    <div class="card"><h3>Ela não é</h3><ul class="l mute" style="margin-top:10px" id="isnt"></ul></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Regras de escrita</h3><div class="g g2" style="margin-top:12px;gap:0 32px"><ul class="l" id="rules1"></ul><ul class="l" id="rules2"></ul></div></div>
+</div></section>
+
+<!-- 9 -->
+<section class="band soft" id="temas"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 9</p><h2>O que a marca fala.</h2></div><p>Temas que constroem autoridade: provam, conteúdo a conteúdo, que ela entende de número, de safra e de gente.</p></div>
+  <div class="g g3" id="temg"></div>
+  <div class="card ink" style="margin-top:16px"><h3>O que a marca não fala</h3><div class="g g2" style="margin-top:12px;gap:0 32px"><ul class="l" id="nao1"></ul><ul class="l" id="nao2"></ul></div></div>
+</div></section>
+
+<!-- 10 -->
+<section class="band" id="assinatura"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Pilar 10</p><h2>Assinatura verbal.</h2></div><p>Três formas de apresentar o nome com um descritivo. O nome é a marca; o descritivo diz, em poucas palavras, o que ela faz pelo produtor.</p></div>
+  <div class="g g3" id="sigs"></div>
+  <p class="note">Nas redes, onde o espaço é curto, a forma reduzida "Jordana Kur · conselheira do produtor" acompanha a primeira assinatura.</p>
+</div></section>
+
+<section class="band soft"><div class="wrap">
+  <div class="secthead"><div><p class="sn">Antes de publicar</p><h2>Para validar com a Jordana.</h2></div><p>Pontos que dependem dela, porque falam da história e do jeito dela.</p></div>
+  <div class="g g3">
+    <div class="card"><h3>"Já estive do seu lado da safra"</h3><p class="mute">A frase aparece no posicionamento e no manifesto. Confirmar se ela se sente bem em contar isso publicamente e até onde a história pessoal entra.</p></div>
+    <div class="card"><h3>Tagline e assinatura principais</h3><p class="mute">Recomendadas: "A safra inteira, do seu lado." e "Jordana Kur Nazareth · Conselheira do produtor rural".</p></div>
+    <div class="card"><h3>Leitura em voz alta</h3><p class="mute">Ler o manifesto e as expressões com ela. O que não sair natural na boca dela muda, mesmo que esteja bem escrito.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span><img src="img/pavio-branding.png" alt="">Pavio · Identidade verbal</span><span>Jordana Kur Nazareth · Dezembro de 2026</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+
+$('#eixosg').innerHTML=[
+ ['Número sem medo','Onde a fazenda perde dinheiro sem ver, custo real por hectare, caixa e dívida explicados sem complicação.','Ajuda o produtor a encarar os números e mostra que abrir a conta é o começo da solução.',['Três lugares onde a fazenda perde dinheiro sem perceber','Quanto custa, de verdade, um hectare de soja','Por que a conta fecha no olho e não fecha no papel']],
+ ['No tempo da safra','Cada decisão tem a sua hora: custeio, plantio, colheita, venda e renegociação.','O conteúdo chega antes de cada janela de decisão, quando o produtor mais precisa.',['O que olhar antes de pegar o custeio','Vender agora ou segurar a soja','Três semanas antes de vencer: o que preparar']],
+ ['O campo de verdade','O agro sem glamour: aperto, cansaço, fé, trabalho e as escolhas difíceis.','É onde o produtor se reconhece. Ninguém fala assim do campo, e é isso que separa a Jordana dos outros.',['O agro que não aparece na internet','"Mais um ano difícil": o que fazer com essa frase','Pedir ajuda não é fraqueza']],
+ ['Família e o que vem depois','Sucessão, a entrada do filho na gestão, legado e a conversa entre gerações.','Fala do que mais pesa para o produtor: não ser o último a tocar a terra da família.',['Como passar a fazenda sem perder o controle','Pai e filho olhando o mesmo número','O que o seu filho precisa saber antes de assumir']],
+ ['Lado a lado','Como é o trabalho com a Jordana: a conversa, o sistema feito para a fazenda, o acompanhamento e os workshops.','Mostra o caminho, tira o medo de "mais uma despesa" e convida para o primeiro passo.',['Um dia de visita a uma fazenda','O que acontece no primeiro mês','Workshop: entenda onde você perde dinheiro']]
+].map((e,i)=>`<div class="card"${i==4?' style="grid-column:span 1"':''}><p class="kicker">Eixo ${i+1}</p><h3>${e[0]}</h3><p>${e[1]}</p><p class="mute">${e[2]}</p><ul class="l" style="margin-top:14px;font-size:15px">${li(e[3])}</ul></div>`).join('')+
+ `<div class="card ink"><p class="kicker">Equilíbrio sugerido</p><ul class="l" style="margin-top:4px">${li(['Número sem medo · 30%','No tempo da safra · 20%','O campo de verdade · 20%','Família e o que vem depois · 15%','Lado a lado · 15%'])}</ul><p class="mute" style="margin-top:12px;font-size:15px">Ensina mais do que vende. O convite para o workshop entra com naturalidade no fim, não no começo.</p></div>`;
+
+$('#phases').innerHTML=[
+ ['Se reconhecer','Antes do contato','O produtor vê a Jordana falando de um aperto que ele conhece e pensa: "ela entende".','Capítulo: o campo de verdade. Mostrar o ano difícil sem drama, com números e sem promessa.','"Se a conta fechou no olho a vida toda e este ano não fechou, o problema não é você. É que chegou a hora de olhar diferente."'],
+ ['Abrir a conversa','Contato','Ele manda uma mensagem. Ela pergunta da história da fazenda antes de perguntar do problema.','Capítulo: primeiro a sua história. Ouvir, entender, confirmar o cenário.','"Antes de falar de número, me conta como a fazenda chegou até aqui."'],
+ ['Decidir junto','Venda','O workshop é o primeiro degrau: ele vê, em pouco tempo, onde está perdendo. Depois decide se segue a safra inteira.','Capítulo: o que pode ser feito. Mostrar o caminho, sem promessa vazia, e combinar a safra.','"Eu não prometo dobrar nada. Prometo que, no fim da safra, você vai saber onde perdeu e o que fez para perder menos."'],
+ ['Lado a lado','Implantação e acompanhamento','A papelada vira um retrato da fazenda. Ele tem um sistema feito para ele e decide com ela, semana a semana.','Capítulo: a virada. O que era escuro fica claro, e a decisão deixa de ser solitária.','"Hoje a gente sabe quanto custa cada hectare. Amanhã você decide com isso na mão."'],
+ ['Contar adiante','Final feliz','A safra fecha perdendo menos. Ele dorme melhor e indica a Jordana para o vizinho.','Capítulo: o próximo passo. Fechar a safra, olhar a próxima e celebrar junto.','"Essa safra é sua. Eu só ajudei a enxergar."']
+].map((p,i)=>`<div class="ph"><span class="t">${i+1} · ${p[1]}</span><h3>${p[0]}</h3><p style="font-size:16px">${p[2]}</p><p class="mute" style="font-size:15px">${p[3]}</p><blockquote>${p[4]}</blockquote></div>`).join('');
+
+const tl=(t,a)=>`<h3>${t}</h3>`+a.map(x=>`<div class="tl"><p>${x[0]}<small>${x[1]}</small></p><button class="cp" data-c="${x[0]}">Copiar</button></div>`).join('');
+$('#tl1').innerHTML=tl('Resumo da marca',[
+ ['Clareza para atravessar a crise.','Alternativa principal, mais direta'],
+ ['Perder menos é o primeiro passo.','Para a oferta e a apresentação comercial'],
+ ['Ninguém atravessa a crise sozinho.','Para abrir vídeos e o perfil'],
+ ['Do seu lado da safra.','Curta, para assinatura de posts']]);
+$('#tl2').innerHTML=tl('Campanha, workshop e conteúdo',[
+ ['Antes de crescer, pare de perder.','Chamada do workshop'],
+ ['O campo não aceita decisões no escuro.','Convite para a primeira conversa'],
+ ['Safra organizada, decisão firme.','Série de conteúdo sobre custos'],
+ ['Qual é a sua próxima conquista no agro?','Pergunta que fecha posts e vídeos']]);
+
+$('#lexg').innerHTML=[
+ ['Palavras da marca',['clareza','lado a lado','próximo passo','perder menos','decisão','acompanhar','enxergar','junto','a safra inteira']],
+ ['Da lavoura e da lida',['safra','custeio','plantio','colheita','talhão','insumo','revenda','hectare','diesel','adubo','saca','porteira']],
+ ['Da conta',['caixa','custo real','conta que fecha','dívida','prazo','vencimento','renegociar','margem','sobra','o banco']],
+ ['Da família',['legado','filho','sucessão','a terra','nome da família','a casa','geração','continuar']],
+ ['Do sentimento',['tranquilidade','alívio','dormir em paz','firmeza','respeito','confiança','fé','coragem']],
+ ['Da ação',['organizar','fechar a torneira','cortar','ajustar','antecipar','encarar','decidir','colocar a casa em ordem']]
+].map((g,i)=>`<div class="card${i==0?' ink':''}"><h3>${g[0]}</h3><div class="chips">${g[1].map(w=>`<span>${w}</span>`).join('')}</div></div>`).join('');
+
+$('#swap').innerHTML=[
+ ['investimento em gestão','o dinheiro que você deixa de perder'],
+ ['otimizar processos','colocar a casa em ordem'],
+ ['dashboard, KPI','o retrato da fazenda, os números que importam'],
+ ['fluxo de caixa projetado','o que vai entrar e o que vai sair até a colheita'],
+ ['inteligência artificial','um sistema feito para a sua fazenda'],
+ ['consultoria personalizada','eu, do seu lado, a safra inteira'],
+ ['cliente','produtor, você, a família'],
+ ['solução','o próximo passo']
+].map(r=>`<tr><td class="strike">${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+
+$('#avoid').innerHTML=['escalar','alavancar','mindset','multiplicar','fórmula','segredo','garantido','resultado explosivo','mentoria','high ticket','disruptivo','agro é pop','sucesso','fique rico','sem esforço','imperdível'].map(w=>`<span>${w}</span>`).join('');
+
+$('#bord').innerHTML=['Ninguém atravessa a crise sozinho.','Perder menos é o primeiro passo pra voltar a crescer.','Qual é a sua próxima conquista?','Quem planta clareza, colhe tranquilidade.'].map(x=>`<p class="quote" style="font-size:clamp(19px,2vw,24px);padding:8px 0">${x}</p>`).join('');
+
+$('#expl').innerHTML=[
+ ['Primeiro contato',['Oi, aqui é a Jordana. Me conta um pouco da sua fazenda?','Antes de qualquer número, quero entender a sua história.']],
+ ['Mostrando um número',['Olha aqui: é neste ponto que o dinheiro está indo embora.','Esse número assusta, eu sei. Mas agora a gente sabe onde mexer.']],
+ ['Notícia difícil',['Vou ser sincera com você, porque é isso que você precisa agora.','Não é o que a gente queria ver. Mas é com isso que a gente decide.']],
+ ['Quando não atende',['Isso eu não faço, e prefiro te dizer agora. Mas sei quem faz.','Não sei responder isso hoje. Vou olhar e te volto.']],
+ ['Na hora de decidir',['Temos duas saídas. Vou te mostrar quanto custa cada uma.','A decisão é sua. Eu fico do lado para você não decidir sozinho.']],
+ ['Quando dá certo',['Essa safra é sua. Eu só ajudei a enxergar.','Perdemos menos do que no ano passado. Agora vamos para a próxima.']],
+ ['Convite nas redes',['Se você sente que perde dinheiro sem saber onde, me chama.','No acompanhamento, você sai sabendo onde a sua fazenda está perdendo.']],
+ ['No WhatsApp, no dia a dia',['Bom dia! Atualizei os números da semana. Dá uma olhada quando puder.','Choveu aí? Me avisa como ficou o plantio que eu ajusto a conta.']]
+].map(e=>`<div class="exp"><h3>${e[0]}</h3><ul>${li(e[1])}</ul></div>`).join('');
+
+$('#tons').innerHTML=[
+ ['Acolhedor','Quando o produtor chega no aperto, cansado ou com vergonha de abrir os números.','Calmo, sem pressa, sem julgamento. Escuta antes de falar.',['mais escuta','menos número'],'Ninguém chega aqui porque quer. Chega porque precisa. E está tudo bem.'],
+ ['Revelador','Quando mostra o que estava escondido na conta e a virada acontece.','Claro e concreto. Faz o produtor enxergar o que não via, sem mistério e sem milagre.',['número na mesa','frase curta'],'O problema não era a safra. Eram 12% de custo que ninguém estava olhando.'],
+ ['Prático','No conteúdo do dia a dia, nos workshops e no acompanhamento.','Ensina sem dar aula. Passo a passo, com exemplo da lavoura e linguagem de conversa.',['como fazer','um passo de cada vez'],'Antes de pegar o custeio, faça três contas. A primeira é esta.'],
+ ['Firme','Quando a notícia é ruim, quando precisa dizer não ou quando o produtor quer esperar a crise passar.','Direto e sincero, com respeito. Nunca duro, nunca frio.',['verdade antes','sem rodeio'],'Esperar a crise passar não é plano. Vamos decidir hoje o que dá para decidir.']
+].map((t,i)=>`<div class="card"><p class="kicker">Tom ${i+1}</p><h3>${t[0]}</h3><p style="margin-top:8px"><span class="mute">Quando:</span> ${t[1]}</p><p><span class="mute">Como soa:</span> ${t[2]}</p><div class="dial">${t[3].map(x=>`<span>${x}</span>`).join('')}</div><p class="ex">${t[4]}</p></div>`).join('');
+
+$('#is').innerHTML=li(['Franca e transparente','Prática e rápida','Firme nos valores','Transformadora: enxerga além do número','Realista sobre a crise','Próxima, mão na massa']);
+$('#isnt').innerHTML=li(['Dura ou fria','Apressada, sem ouvir','Autoritária','Guru de fórmula ou de tecnologia','Pessimista ou dramática','Influenciadora ou palestrante']);
+$('#rules1').innerHTML=li(['Primeira pessoa, e o produtor é "você"','Frases curtas, uma ideia por frase','Número concreto no lugar de adjetivo','Pergunta direta: "qual é a sua próxima conquista?"']);
+$('#rules2').innerHTML=li(['Exemplo da lavoura, não do escritório','Pode dizer "não sei" e "isso eu não faço"','Nunca promete multiplicar resultado','Nunca expõe cliente sem autorização']);
+
+$('#temg').innerHTML=[
+ ['Onde a fazenda perde dinheiro','Os vazamentos mais comuns: insumo comprado fora de hora, máquina parada, juros que ninguém somou.'],
+ ['Custo real de produção','Quanto custa cada hectare e cada saca, com tudo dentro, e por que a conta do olho engana.'],
+ ['Caixa no tempo da safra','O que entra e o que sai de custeio a colheita, e como não ser pego de surpresa no vencimento.'],
+ ['Conversa com banco e fornecedores','Como chegar preparado para negociar prazo, com os números na mão e a cabeça no lugar.'],
+ ['Sucessão e a próxima geração','Como passar a gestão sem perder o controle e como pai e filho podem olhar a mesma conta.'],
+ ['Casa em ordem','Documentos, contratos e controles organizados: o básico que evita prejuízo e dor de cabeça.'],
+ ['Tecnologia a serviço da fazenda','Sistema simples, feito para a realidade da fazenda. Sem modismo e sem promessa de robô que resolve tudo.'],
+ ['O peso da decisão','Pressão, solidão e cansaço de quem decide sozinho. Por que pedir ajuda é atitude de quem cuida do que tem.'],
+ ['O cenário traduzido','Dólar, juros, preço da soja e clima: o que cada notícia muda na conta da sua fazenda.']
+].map((t,i)=>`<div class="card"><p class="kicker">${i+1}</p><h3>${t[0]}</h3><p class="mute">${t[1]}</p></div>`).join('');
+$('#nao1').innerHTML=li(['Promessa de dobrar, multiplicar ou ficar rico','Ostentação e o agro de vitrine','Política partidária']);
+$('#nao2').innerHTML=li(['Números ou nomes de clientes sem autorização','História pessoal sem revisão antes de publicar','Fórmula pronta que serve para qualquer fazenda']);
+
+$('#sigs').innerHTML=[
+ ['Principal','Conselheira do produtor rural','Uso geral: perfil, site, cartão, apresentação e assinatura de e-mail. Diz o papel dela em três palavras.'],
+ ['Descritiva','Gestão e clareza para quem vive do campo','Materiais comerciais, workshop e LinkedIn. Explica o que ela faz para quem ainda não a conhece.'],
+ ['De relação','Lado a lado, a safra inteira','Vídeos, fechamento de posts e encerramento do workshop. Traz o jeito de trabalhar e a promessa.']
+].map((s,i)=>`<div class="card sig${i==0?' ink':''}"><div><p class="kicker">${i+1} · ${s[0]}</p><p class="nm">Jordana<br>Kur Nazareth</p><span class="ds">${s[1]}</span></div><div style="display:flex;justify-content:space-between;align-items:end;gap:12px"><p class="use ${i==0?'':'mute'}" style="${i==0?'opacity:.75':''}">${s[2]}</p><button class="cp" data-c="Jordana Kur Nazareth · ${s[1]}">Copiar</button></div></div>`).join('');
+
+document.addEventListener('click',async e=>{const b=e.target.closest('.cp');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copiado'}catch(_){b.textContent='Não copiou'}setTimeout(()=>b.textContent='Copiar',1600)});
+
+const links=[...document.querySelectorAll('#nav a')];
+const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')=='#'+en.target.id;a.classList.toggle('on',on);if(on){const n=a.parentElement;n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2}})}},{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)io.observe(s)});
+}
+</script>
+</body>
+</html>
